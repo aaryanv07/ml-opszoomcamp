@@ -1,0 +1,245 @@
+{
+  "name": "bleach",
+  "version": "6.3.0",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "bleach-6.3.0-py310h06a4308_0.conda",
+  "md5": "5d90f21b4b285dde9b5e8c4d71e76d07",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/bleach-6.3.0-py310h06a4308_0.conda",
+  "sha256": "4bcf452b1eba92e44bb4688b8cc9df20e87df1eaee7622ebd5b3f41549322495",
+  "depends": [
+    "webencodings",
+    "python >=3.10,<3.11.0a0",
+    "html5lib 1.1"
+  ],
+  "constrains": [
+    "tinycss2 >=1.1.0,<1.5"
+  ],
+  "license": "Apache-2.0",
+  "timestamp": 1764153589000,
+  "size": 85402,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/bleach-6.3.0-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/bleach-6.3.0-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/METADATA",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/RECORD",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/WHEEL",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/bleach-6.3.0.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/bleach/__init__.py",
+    "lib/python3.10/site-packages/bleach/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/callbacks.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/css_sanitizer.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/html5lib_shim.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/linkifier.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/parse_shim.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/sanitizer.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/__pycache__/six_shim.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/_vendor/__pycache__/parse.cpython-310.pyc",
+    "lib/python3.10/site-packages/bleach/_vendor/parse.py",
+    "lib/python3.10/site-packages/bleach/callbacks.py",
+    "lib/python3.10/site-packages/bleach/css_sanitizer.py",
+    "lib/python3.10/site-packages/bleach/html5lib_shim.py",
+    "lib/python3.10/site-packages/bleach/linkifier.py",
+    "lib/python3.10/site-packages/bleach/parse_shim.py",
+    "lib/python3.10/site-packages/bleach/sanitizer.py",
+    "lib/python3.10/site-packages/bleach/six_shim.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "cfa959d25f28bb83eec1904618dc24d967a1b107f74967bd9e28db300b71a1ae",
+        "size_in_bytes": 31237,
+        "sha256_in_prefix": "cfa959d25f28bb83eec1904618dc24d967a1b107f74967bd9e28db300b71a1ae"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "8f4c2cc3c49248b804bd06e4b976d8d4ee0f649a5e6f52626431fb14f8656eb3",
+        "size_in_bytes": 1809,
+        "sha256_in_prefix": "8f4c2cc3c49248b804bd06e4b976d8d4ee0f649a5e6f52626431fb14f8656eb3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "fe31d6c1f6b9dcc5811095f02c227acd7641cf899ad78e63f5220bedce92cc00",
+        "size_in_bytes": 96,
+        "sha256_in_prefix": "fe31d6c1f6b9dcc5811095f02c227acd7641cf899ad78e63f5220bedce92cc00"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "bec2238c149a632b8fb26813f687aceabab80327f3270769c2c16157883d3130",
+        "size_in_bytes": 569,
+        "sha256_in_prefix": "bec2238c149a632b8fb26813f687aceabab80327f3270769c2c16157883d3130"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach-6.3.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "75cbf4c0a232481d333230045cbc18e15d3edc837d519406013d700e67d02026",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "75cbf4c0a232481d333230045cbc18e15d3edc837d519406013d700e67d02026"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ebd4333b633545454db68ab22a366cfc0b7812cfabaaed61fb39be9e82ddffb8",
+        "size_in_bytes": 3647,
+        "sha256_in_prefix": "ebd4333b633545454db68ab22a366cfc0b7812cfabaaed61fb39be9e82ddffb8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "54ded1120010f862c21cf80d36d06a8e7609a34d3a57e4c0a7bc40a2b32911a5",
+        "size_in_bytes": 3612,
+        "sha256_in_prefix": "54ded1120010f862c21cf80d36d06a8e7609a34d3a57e4c0a7bc40a2b32911a5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/callbacks.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9fa6a630e0ba533d9db24a9e8e0c7d364788f9a8e04a6b639d6546074da75acf",
+        "size_in_bytes": 999,
+        "sha256_in_prefix": "9fa6a630e0ba533d9db24a9e8e0c7d364788f9a8e04a6b639d6546074da75acf"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/css_sanitizer.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "872a99d94f207635cae3eec02b1f56ef59aa61d5604916751ae64d97bde4ceb0",
+        "size_in_bytes": 1780,
+        "sha256_in_prefix": "872a99d94f207635cae3eec02b1f56ef59aa61d5604916751ae64d97bde4ceb0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/html5lib_shim.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "4f3b162b1004dbedd05baf1e527ab4181fe441f588d8b7674d9bef11836f45dc",
+        "size_in_bytes": 13120,
+        "sha256_in_prefix": "4f3b162b1004dbedd05baf1e527ab4181fe441f588d8b7674d9bef11836f45dc"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/linkifier.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b3646e62973e180b29a40f5be52f45b427c9224139c9100bc193c9322e73c95b",
+        "size_in_bytes": 12864,
+        "sha256_in_prefix": "b3646e62973e180b29a40f5be52f45b427c9224139c9100bc193c9322e73c95b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/parse_shim.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "3b9a3cd008c7d46394e36a981d24b1e5948d93c85a28f449340b0f4b5ac7a112",
+        "size_in_bytes": 195,
+        "sha256_in_prefix": "3b9a3cd008c7d46394e36a981d24b1e5948d93c85a28f449340b0f4b5ac7a112"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/sanitizer.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "584b5c5f06b9e7c2ace500ad9ff5b65076f560f112095b5798f47c0c483cc0f0",
+        "size_in_bytes": 12935,
+        "sha256_in_prefix": "584b5c5f06b9e7c2ace500ad9ff5b65076f560f112095b5798f47c0c483cc0f0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/__pycache__/six_shim.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "52d7fdd0d0143a28eec288148da2881deb003454b6199ab035a34a44d9b78769",
+        "size_in_bytes": 483,
+        "sha256_in_prefix": "52d7fdd0d0143a28eec288148da2881deb003454b6199ab035a34a44d9b78769"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/_vendor/__pycache__/parse.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9247439acfb6f2d30038c5164531ece728a90bb02665b7a5af9e78fe6ed2cd39",
+        "size_in_bytes": 30530,
+        "sha256_in_prefix": "9247439acfb6f2d30038c5164531ece728a90bb02665b7a5af9e78fe6ed2cd39"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/_vendor/parse.py",
+        "path_type": "hardlink",
+        "sha256": "46af966e33b6247ae1d57d9459115a3eb46cda9f809c9f14e052abc2fe8dacb2",
+        "size_in_bytes": 39023,
+        "sha256_in_prefix": "46af966e33b6247ae1d57d9459115a3eb46cda9f809c9f14e052abc2fe8dacb2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/callbacks.py",
+        "path_type": "hardlink",
+        "sha256": "24d4c688ce7fddb2ac1a5b6947d658133fc2fdbefebdf0e54d37500a2adb7727",
+        "size_in_bytes": 752,
+        "sha256_in_prefix": "24d4c688ce7fddb2ac1a5b6947d658133fc2fdbefebdf0e54d37500a2adb7727"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/css_sanitizer.py",
+        "path_type": "hardlink",
+        "sha256": "40533144a054312b8dbd8915a41d9644140eeb4f5e15b53ea7d3ff2e153a8ed3",
+        "size_in_bytes": 2526,
+        "sha256_in_prefix": "40533144a054312b8dbd8915a41d9644140eeb4f5e15b53ea7d3ff2e153a8ed3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/html5lib_shim.py",
+        "path_type": "hardlink",
+        "sha256": "330139af33d6f8a60741f80b8c58fbcb5f79dfb4d2b5a0c100944808364d6563",
+        "size_in_bytes": 23439,
+        "sha256_in_prefix": "330139af33d6f8a60741f80b8c58fbcb5f79dfb4d2b5a0c100944808364d6563"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/linkifier.py",
+        "path_type": "hardlink",
+        "sha256": "bd63972ae4578aba42c1e8d4104c9f7bc11627bac196278c0c47ab83de4e84f5",
+        "size_in_bytes": 22375,
+        "sha256_in_prefix": "bd63972ae4578aba42c1e8d4104c9f7bc11627bac196278c0c47ab83de4e84f5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/parse_shim.py",
+        "path_type": "hardlink",
+        "sha256": "5433ce74138a6ee0c471e295bdfa2081cafa037df66e472ae19f2332d3899404",
+        "size_in_bytes": 50,
+        "sha256_in_prefix": "5433ce74138a6ee0c471e295bdfa2081cafa037df66e472ae19f2332d3899404"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/sanitizer.py",
+        "path_type": "hardlink",
+        "sha256": "8f6b862754b599778944b54e12d90310783f89a6d787acad9580cb40ebefe706",
+        "size_in_bytes": 21928,
+        "sha256_in_prefix": "8f6b862754b599778944b54e12d90310783f89a6d787acad9580cb40ebefe706"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/bleach/six_shim.py",
+        "path_type": "hardlink",
+        "sha256": "e272efe56703c8261a604a5056e23d23fdedd3a54c501aff9f8089027e274304",
+        "size_in_bytes": 305,
+        "sha256_in_prefix": "e272efe56703c8261a604a5056e23d23fdedd3a54c501aff9f8089027e274304"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/bleach-6.3.0-py310h06a4308_0",
+    "type": 1
+  }
+}

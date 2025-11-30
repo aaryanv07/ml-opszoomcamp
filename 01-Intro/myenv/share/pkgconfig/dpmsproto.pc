@@ -1,0 +1,7 @@
+prefix=/workspaces/ml-opszoomcamp/01-Intro/myenv
+includedir=${prefix}/include
+
+Name: DPMSProto
+Description: DPMS extension headers
+Version: 1.2
+Cflags: -I${includedir}

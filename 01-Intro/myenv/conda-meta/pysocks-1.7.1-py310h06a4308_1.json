@@ -1,0 +1,129 @@
+{
+  "name": "pysocks",
+  "version": "1.7.1",
+  "build": "py310h06a4308_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "pysocks-1.7.1-py310h06a4308_1.conda",
+  "md5": "6ea69418866bf1517ece2f932fec6a0f",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/pysocks-1.7.1-py310h06a4308_1.conda",
+  "sha256": "4edb60c231216649a0bbcebb2552960ee7c143cfc744a3d5317cd6e6117147c6",
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD 3-Clause",
+  "timestamp": 1761753024000,
+  "size": 29648,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/pysocks-1.7.1-py310h06a4308_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/pysocks-1.7.1-py310h06a4308_1",
+  "files": [
+    "lib/python3.10/site-packages/__pycache__/socks.cpython-310.pyc",
+    "lib/python3.10/site-packages/__pycache__/sockshandler.cpython-310.pyc",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/METADATA",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/RECORD",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/WHEEL",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/socks.py",
+    "lib/python3.10/site-packages/sockshandler.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/__pycache__/socks.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "4b463a6152930ed5aadf08e8d1210d7a64d2f8f8c751c592ccac81367afb0691",
+        "size_in_bytes": 21213,
+        "sha256_in_prefix": "4b463a6152930ed5aadf08e8d1210d7a64d2f8f8c751c592ccac81367afb0691"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/__pycache__/sockshandler.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8ba1a3426c18cb09d5b671e5678b3c759245b9bb1d2702073f6d086acff557f3",
+        "size_in_bytes": 4074,
+        "sha256_in_prefix": "8ba1a3426c18cb09d5b671e5678b3c759245b9bb1d2702073f6d086acff557f3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "b34b4249a4f458944be8d352ed65e19fdb9ae8408157c0db0a222e34c680f609",
+        "size_in_bytes": 13468,
+        "sha256_in_prefix": "b34b4249a4f458944be8d352ed65e19fdb9ae8408157c0db0a222e34c680f609"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "57dcc0f9519a709c71bec44eb590fb0777cdee28c767752876e0be4984f580bb",
+        "size_in_bytes": 893,
+        "sha256_in_prefix": "57dcc0f9519a709c71bec44eb590fb0777cdee28c767752876e0be4984f580bb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "df5d53ffd5b93e072a83bc1dd34202585b403d5dad508277b19ce8e9b1d65f2d",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "df5d53ffd5b93e072a83bc1dd34202585b403d5dad508277b19ce8e9b1d65f2d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "7027e214e014eb78b7adcc1ceda5aca713a79fc4f6a0c52c9da5b3e707e6ffe9",
+        "size_in_bytes": 1401,
+        "sha256_in_prefix": "7027e214e014eb78b7adcc1ceda5aca713a79fc4f6a0c52c9da5b3e707e6ffe9"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pysocks-1.7.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "4ca48e21f0850682bd118f050586d8a82dcf59ddfef86d79a61f67f3e4073c39",
+        "size_in_bytes": 19,
+        "sha256_in_prefix": "4ca48e21f0850682bd118f050586d8a82dcf59ddfef86d79a61f67f3e4073c39"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/socks.py",
+        "path_type": "hardlink",
+        "sha256": "c4e627dbbb7d206adb4c1cd6b1452e3dad1806ea6582253293390e0795798856",
+        "size_in_bytes": 31086,
+        "sha256_in_prefix": "c4e627dbbb7d206adb4c1cd6b1452e3dad1806ea6582253293390e0795798856"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sockshandler.py",
+        "path_type": "hardlink",
+        "sha256": "d926068fea70b7592380ba19026c9e6845c27990d64667d54bf406ea412b1ad6",
+        "size_in_bytes": 3966,
+        "sha256_in_prefix": "d926068fea70b7592380ba19026c9e6845c27990d64667d54bf406ea412b1ad6"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/pysocks-1.7.1-py310h06a4308_1",
+    "type": 1
+  }
+}

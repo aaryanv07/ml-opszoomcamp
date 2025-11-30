@@ -1,0 +1,392 @@
+{
+  "name": "requests",
+  "version": "2.32.5",
+  "build": "py310h06a4308_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "requests-2.32.5-py310h06a4308_1.conda",
+  "md5": "af8c471ee325203f1f1490aa8e12a3cf",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/requests-2.32.5-py310h06a4308_1.conda",
+  "sha256": "965a05f9d3b55dc627fc60dab5216d242690a5e048df8d2bc7177c6bdd6687db",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "certifi >=2017.4.17",
+    "idna >=2.5,<4",
+    "charset-normalizer >=2,<4",
+    "urllib3 >=1.21.1,<3"
+  ],
+  "constrains": [
+    "chardet >=3.0.2,<6",
+    "pysocks >=1.5.6,!=1.5.7"
+  ],
+  "license": "Apache-2.0",
+  "timestamp": 1762359604000,
+  "size": 144885,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/requests-2.32.5-py310h06a4308_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/requests-2.32.5-py310h06a4308_1",
+  "files": [
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/METADATA",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/RECORD",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/WHEEL",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/requests-2.32.5.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/requests/__init__.py",
+    "lib/python3.10/site-packages/requests/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/__version__.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/_internal_utils.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/adapters.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/api.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/auth.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/certs.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/compat.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/cookies.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/exceptions.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/help.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/hooks.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/models.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/packages.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/sessions.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/status_codes.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/structures.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__pycache__/utils.cpython-310.pyc",
+    "lib/python3.10/site-packages/requests/__version__.py",
+    "lib/python3.10/site-packages/requests/_internal_utils.py",
+    "lib/python3.10/site-packages/requests/adapters.py",
+    "lib/python3.10/site-packages/requests/api.py",
+    "lib/python3.10/site-packages/requests/auth.py",
+    "lib/python3.10/site-packages/requests/certs.py",
+    "lib/python3.10/site-packages/requests/compat.py",
+    "lib/python3.10/site-packages/requests/cookies.py",
+    "lib/python3.10/site-packages/requests/exceptions.py",
+    "lib/python3.10/site-packages/requests/help.py",
+    "lib/python3.10/site-packages/requests/hooks.py",
+    "lib/python3.10/site-packages/requests/models.py",
+    "lib/python3.10/site-packages/requests/packages.py",
+    "lib/python3.10/site-packages/requests/sessions.py",
+    "lib/python3.10/site-packages/requests/status_codes.py",
+    "lib/python3.10/site-packages/requests/structures.py",
+    "lib/python3.10/site-packages/requests/utils.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "65b5a08da81f4915513e760965ff14b7518f65b7bb3efe0dab364bbcc4d40cb0",
+        "size_in_bytes": 4945,
+        "sha256_in_prefix": "65b5a08da81f4915513e760965ff14b7518f65b7bb3efe0dab364bbcc4d40cb0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "54f1066dfc10288ff1bc257c218678c87d35645e1fef4d28dcecb95982f59d0f",
+        "size_in_bytes": 2957,
+        "sha256_in_prefix": "54f1066dfc10288ff1bc257c218678c87d35645e1fef4d28dcecb95982f59d0f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "2a88d77800886e38978ae518892f70e7850a495692774626ba17c097bb0d2618",
+        "size_in_bytes": 98,
+        "sha256_in_prefix": "2a88d77800886e38978ae518892f70e7850a495692774626ba17c097bb0d2618"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+        "size_in_bytes": 10142,
+        "sha256_in_prefix": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests-2.32.5.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "7cc4959877dbe6b6c63a8eb1bfe3bfb545fa8fe5b28b1b2c13e4a7c1c0d1c4d4",
+        "size_in_bytes": 9,
+        "sha256_in_prefix": "7cc4959877dbe6b6c63a8eb1bfe3bfb545fa8fe5b28b1b2c13e4a7c1c0d1c4d4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3168011198f0c804fb1ad8fb23a54f6bd3aca8a0afb69992874d90215915adb",
+        "size_in_bytes": 5072,
+        "sha256_in_prefix": "e3168011198f0c804fb1ad8fb23a54f6bd3aca8a0afb69992874d90215915adb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0f73dbce910c4fb46e16f7d4b5e9ba8fdc8764a6f8808b324add3f928dcad23c",
+        "size_in_bytes": 3886,
+        "sha256_in_prefix": "0f73dbce910c4fb46e16f7d4b5e9ba8fdc8764a6f8808b324add3f928dcad23c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/__version__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0070c49ff45c11a7df9615a6c5f205e4c7acfb619986c30e7af5bc1157bc1414",
+        "size_in_bytes": 500,
+        "sha256_in_prefix": "0070c49ff45c11a7df9615a6c5f205e4c7acfb619986c30e7af5bc1157bc1414"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/_internal_utils.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "819faf80e14f6537b4823bf90b9b22ab6034a783e9ebaa6d4ba1918b0fe6fbb5",
+        "size_in_bytes": 1576,
+        "sha256_in_prefix": "819faf80e14f6537b4823bf90b9b22ab6034a783e9ebaa6d4ba1918b0fe6fbb5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/adapters.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a2c5823c43c6e6a1718cf82957f98b0e90fbee7c219e0dbb9c5b7ea9781a427",
+        "size_in_bytes": 21633,
+        "sha256_in_prefix": "4a2c5823c43c6e6a1718cf82957f98b0e90fbee7c219e0dbb9c5b7ea9781a427"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/api.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a6a07d464322b36a7e81870216d3802dceed38be5fca2128b5f53dae995a8165",
+        "size_in_bytes": 6676,
+        "sha256_in_prefix": "a6a07d464322b36a7e81870216d3802dceed38be5fca2128b5f53dae995a8165"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/auth.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8071760e2d5153b3e95e7f884c7f15df75c46a34127fdbbff2564657b4983455",
+        "size_in_bytes": 8072,
+        "sha256_in_prefix": "8071760e2d5153b3e95e7f884c7f15df75c46a34127fdbbff2564657b4983455"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/certs.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2c6f83043bc456f35ad432b3b7a37e4b427084e7a13b71a534a1bfa363b466f5",
+        "size_in_bytes": 577,
+        "sha256_in_prefix": "2c6f83043bc456f35ad432b3b7a37e4b427084e7a13b71a534a1bfa363b466f5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/compat.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9c879237ec46ef116f2c23a0e6bbad8e91daf7ad9b34f9635633677406417108",
+        "size_in_bytes": 1908,
+        "sha256_in_prefix": "9c879237ec46ef116f2c23a0e6bbad8e91daf7ad9b34f9635633677406417108"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/cookies.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "078dc14c223b6a305f9aeafd2bfea12b6a7f028f540b7ed722a9b073fd5502ac",
+        "size_in_bytes": 18671,
+        "sha256_in_prefix": "078dc14c223b6a305f9aeafd2bfea12b6a7f028f540b7ed722a9b073fd5502ac"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/exceptions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "39cd966a477f25b503818ac26c65c7661799b2ca2aed5ea62fd1e932586e5f9a",
+        "size_in_bytes": 6179,
+        "sha256_in_prefix": "39cd966a477f25b503818ac26c65c7661799b2ca2aed5ea62fd1e932586e5f9a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/help.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5402b2dd0b0d128dd207f7cb5a9670fd20a2b25b3558cbc401ae8bc1ec4fc4b2",
+        "size_in_bytes": 2799,
+        "sha256_in_prefix": "5402b2dd0b0d128dd207f7cb5a9670fd20a2b25b3558cbc401ae8bc1ec4fc4b2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/hooks.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "60539a96ae9a7c2ba162d7e4c0a17dae2fd640a2a5c5573a2f8ed72a8c57987a",
+        "size_in_bytes": 944,
+        "sha256_in_prefix": "60539a96ae9a7c2ba162d7e4c0a17dae2fd640a2a5c5573a2f8ed72a8c57987a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/models.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "680d5eb4e366b3a00b841cd3b2127eeef9e52add2810fb1bf7b2490b52f2ac79",
+        "size_in_bytes": 24261,
+        "sha256_in_prefix": "680d5eb4e366b3a00b841cd3b2127eeef9e52add2810fb1bf7b2490b52f2ac79"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/packages.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "22f3d0a6d14f394b18f45e6cd3db02b0d56252245d6a3d145e3c100dcc0e7737",
+        "size_in_bytes": 581,
+        "sha256_in_prefix": "22f3d0a6d14f394b18f45e6cd3db02b0d56252245d6a3d145e3c100dcc0e7737"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/sessions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0ca3b4a819af1081f10223f18af22f3ecd1262ed73ac21309fbdf29263b064a3",
+        "size_in_bytes": 19682,
+        "sha256_in_prefix": "0ca3b4a819af1081f10223f18af22f3ecd1262ed73ac21309fbdf29263b064a3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/status_codes.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0dea0e236206aa94c8c293a28fe045d609a4533079242fb3a8b29d40f9bfb79b",
+        "size_in_bytes": 4694,
+        "sha256_in_prefix": "0dea0e236206aa94c8c293a28fe045d609a4533079242fb3a8b29d40f9bfb79b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/structures.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f9bc01fec71b07a3c1f262cb392125c1e15138197cdb1a6a7d0123f44eb2dc91",
+        "size_in_bytes": 4388,
+        "sha256_in_prefix": "f9bc01fec71b07a3c1f262cb392125c1e15138197cdb1a6a7d0123f44eb2dc91"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__pycache__/utils.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "88bf3cbed89cafca8c5b23db59856e2210c6b997f6cc0a33c6596b61292a3d57",
+        "size_in_bytes": 24479,
+        "sha256_in_prefix": "88bf3cbed89cafca8c5b23db59856e2210c6b997f6cc0a33c6596b61292a3d57"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/__version__.py",
+        "path_type": "hardlink",
+        "sha256": "40a0dc78af0afee8eac030dcde862b474a1d381620295390439bc56a9fc6fdc8",
+        "size_in_bytes": 435,
+        "sha256_in_prefix": "40a0dc78af0afee8eac030dcde862b474a1d381620295390439bc56a9fc6fdc8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/_internal_utils.py",
+        "path_type": "hardlink",
+        "sha256": "9cc4329abe21b37d93a95a3901b0ab99c24486f3d487bc57965bb2ab0b252e24",
+        "size_in_bytes": 1495,
+        "sha256_in_prefix": "9cc4329abe21b37d93a95a3901b0ab99c24486f3d487bc57965bb2ab0b252e24"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/adapters.py",
+        "path_type": "hardlink",
+        "sha256": "f275f5d7781b6f5db7694b71d844e400dffa22c617f8cd9f4682c696e4c47119",
+        "size_in_bytes": 26285,
+        "sha256_in_prefix": "f275f5d7781b6f5db7694b71d844e400dffa22c617f8cd9f4682c696e4c47119"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/api.py",
+        "path_type": "hardlink",
+        "sha256": "fd96fd39aeedcd5222cd32b016b3e30c463d7a3b66fce9d2444467003c46b10b",
+        "size_in_bytes": 6449,
+        "sha256_in_prefix": "fd96fd39aeedcd5222cd32b016b3e30c463d7a3b66fce9d2444467003c46b10b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/auth.py",
+        "path_type": "hardlink",
+        "sha256": "905ef9b6a9cb72d67d31ffe19bd4d9223e1c4169cde6ec51cfca16b31e70991d",
+        "size_in_bytes": 10186,
+        "sha256_in_prefix": "905ef9b6a9cb72d67d31ffe19bd4d9223e1c4169cde6ec51cfca16b31e70991d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/certs.py",
+        "path_type": "hardlink",
+        "sha256": "67d49be35d009efea35054f2b2cd23145854eb1b2df1cb442ea7f2f04bf6de0c",
+        "size_in_bytes": 429,
+        "sha256_in_prefix": "67d49be35d009efea35054f2b2cd23145854eb1b2df1cb442ea7f2f04bf6de0c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/compat.py",
+        "path_type": "hardlink",
+        "sha256": "27bb088d1e97a031a9e494d5ccec642b97d2a145546bf3e373b8916610161a62",
+        "size_in_bytes": 2142,
+        "sha256_in_prefix": "27bb088d1e97a031a9e494d5ccec642b97d2a145546bf3e373b8916610161a62"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/cookies.py",
+        "path_type": "hardlink",
+        "sha256": "6cd8be8aa123e0d3d9d34fa86feac7bf392f39bccdde5129830de0ea9692dd7c",
+        "size_in_bytes": 18590,
+        "sha256_in_prefix": "6cd8be8aa123e0d3d9d34fa86feac7bf392f39bccdde5129830de0ea9692dd7c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "8c93d2d545804ecf3a4a155468ba2b4e225bd52686ba83445a020225ea7e5646",
+        "size_in_bytes": 4260,
+        "sha256_in_prefix": "8c93d2d545804ecf3a4a155468ba2b4e225bd52686ba83445a020225ea7e5646"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/help.py",
+        "path_type": "hardlink",
+        "sha256": "80f5f977f1fb5ddf3c6830017a386a1a097d075545453b79066898bcbdcfcc84",
+        "size_in_bytes": 3875,
+        "sha256_in_prefix": "80f5f977f1fb5ddf3c6830017a386a1a097d075545453b79066898bcbdcfcc84"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/hooks.py",
+        "path_type": "hardlink",
+        "sha256": "0a2bb2b221c0dfd57951f702057148c7cdc8ac3a6ec1f37d45c4d482fdbc7ed4",
+        "size_in_bytes": 733,
+        "sha256_in_prefix": "0a2bb2b221c0dfd57951f702057148c7cdc8ac3a6ec1f37d45c4d482fdbc7ed4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/models.py",
+        "path_type": "hardlink",
+        "sha256": "32365d67893bb67c3ed67cf93ca4a18e63e6ab29342fa0dc8b09c59e06ff564e",
+        "size_in_bytes": 35510,
+        "sha256_in_prefix": "32365d67893bb67c3ed67cf93ca4a18e63e6ab29342fa0dc8b09c59e06ff564e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/packages.py",
+        "path_type": "hardlink",
+        "sha256": "fe0d2067af355320252874631fa91a9db6a8c71d9e01beaacdc5e2383c932287",
+        "size_in_bytes": 904,
+        "sha256_in_prefix": "fe0d2067af355320252874631fa91a9db6a8c71d9e01beaacdc5e2383c932287"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/sessions.py",
+        "path_type": "hardlink",
+        "sha256": "0a5d5da449ce7f0af3ccf6e4bbe7a67a935e37846dff4ff9f08cb6c7e2464e6f",
+        "size_in_bytes": 30503,
+        "sha256_in_prefix": "0a5d5da449ce7f0af3ccf6e4bbe7a67a935e37846dff4ff9f08cb6c7e2464e6f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/status_codes.py",
+        "path_type": "hardlink",
+        "sha256": "889500780db96da4ddc3ee8f7c3d1e178aa1a48343251248fb268cab1b382c42",
+        "size_in_bytes": 4322,
+        "sha256_in_prefix": "889500780db96da4ddc3ee8f7c3d1e178aa1a48343251248fb268cab1b382c42"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/structures.py",
+        "path_type": "hardlink",
+        "sha256": "f886e6855cf4e92fb968f499b94b6167afba0fd5ce8d1b935c739a6d8d38d573",
+        "size_in_bytes": 2912,
+        "sha256_in_prefix": "f886e6855cf4e92fb968f499b94b6167afba0fd5ce8d1b935c739a6d8d38d573"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/requests/utils.py",
+        "path_type": "hardlink",
+        "sha256": "5aa53ceab677c2f842fad42359c8ed1ff1c4299c1607789609957a496e4311d4",
+        "size_in_bytes": 33213,
+        "sha256_in_prefix": "5aa53ceab677c2f842fad42359c8ed1ff1c4299c1607789609957a496e4311d4"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/requests-2.32.5-py310h06a4308_1",
+    "type": 1
+  }
+}

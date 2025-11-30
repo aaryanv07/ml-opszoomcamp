@@ -1,0 +1,32 @@
+{
+  "name": "typing-extensions",
+  "version": "4.15.0",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "typing-extensions-4.15.0-py310h06a4308_0.conda",
+  "md5": "b6b42738bbc042288fb6808976ac5c71",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/typing-extensions-4.15.0-py310h06a4308_0.conda",
+  "sha256": "0e79b1e4780092f7a9869f663ffa7bce7272e58e39f84c0031d8bd9bf7ba2968",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "typing_extensions 4.15.0 py310h06a4308_0"
+  ],
+  "constrains": [],
+  "license": "PSF-2.0",
+  "timestamp": 1756280988000,
+  "size": 11196,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/typing-extensions-4.15.0-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/typing-extensions-4.15.0-py310h06a4308_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/typing-extensions-4.15.0-py310h06a4308_0",
+    "type": 1
+  }
+}

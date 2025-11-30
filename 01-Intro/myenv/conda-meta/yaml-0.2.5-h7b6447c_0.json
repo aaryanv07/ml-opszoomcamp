@@ -1,0 +1,81 @@
+{
+  "name": "yaml",
+  "version": "0.2.5",
+  "build": "h7b6447c_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "yaml-0.2.5-h7b6447c_0.conda",
+  "md5": "39fdbf4db769e494ffb06d95680c83d8",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/yaml-0.2.5-h7b6447c_0.conda",
+  "sha256": "e22753e19432d606139f7a604757839d265dff93345226ba0732676526870e28",
+  "depends": [
+    "libgcc-ng >=7.3.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1593116114000,
+  "size": 76992,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/yaml-0.2.5-h7b6447c_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/yaml-0.2.5-h7b6447c_0",
+  "files": [
+    "include/yaml.h",
+    "lib/libyaml-0.so.2",
+    "lib/libyaml-0.so.2.0.9",
+    "lib/libyaml.a",
+    "lib/libyaml.so",
+    "lib/pkgconfig/yaml-0.1.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/yaml.h",
+        "path_type": "hardlink",
+        "sha256": "de39c9fc2b2c8584775e6d0dc0f13c8e778ceba47d419cff9d85465ca35d6954",
+        "size_in_bytes": 54439,
+        "sha256_in_prefix": "de39c9fc2b2c8584775e6d0dc0f13c8e778ceba47d419cff9d85465ca35d6954"
+      },
+      {
+        "_path": "lib/libyaml-0.so.2",
+        "path_type": "softlink",
+        "sha256": "ea079a6864ca10a6f8ea7d2d312c71121f5c966dc8e334f713a3bc8eb242ee49",
+        "size_in_bytes": 125072
+      },
+      {
+        "_path": "lib/libyaml-0.so.2.0.9",
+        "path_type": "hardlink",
+        "sha256": "ea079a6864ca10a6f8ea7d2d312c71121f5c966dc8e334f713a3bc8eb242ee49",
+        "size_in_bytes": 125072,
+        "sha256_in_prefix": "ea079a6864ca10a6f8ea7d2d312c71121f5c966dc8e334f713a3bc8eb242ee49"
+      },
+      {
+        "_path": "lib/libyaml.a",
+        "path_type": "hardlink",
+        "sha256": "dcb5ac836eab886f9e8220c17c77cab81376e4292fa94b9c664201ebd285fc63",
+        "size_in_bytes": 175496,
+        "sha256_in_prefix": "dcb5ac836eab886f9e8220c17c77cab81376e4292fa94b9c664201ebd285fc63"
+      },
+      {
+        "_path": "lib/libyaml.so",
+        "path_type": "softlink",
+        "sha256": "ea079a6864ca10a6f8ea7d2d312c71121f5c966dc8e334f713a3bc8eb242ee49",
+        "size_in_bytes": 125072
+      },
+      {
+        "_path": "lib/pkgconfig/yaml-0.1.pc",
+        "prefix_placeholder": "/opt/anaconda1anaconda2anaconda3",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ccaa923d9a666534b8b05bd03b38e0ce1f92ee3ccf4e2c0aad93b29f19db613f",
+        "size_in_bytes": 240,
+        "sha256_in_prefix": "28551b79f0c07ea48da735f0edd74ab627ef3f733cf91d975fd97e0b5067bd3e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/yaml-0.2.5-h7b6447c_0",
+    "type": 1
+  }
+}

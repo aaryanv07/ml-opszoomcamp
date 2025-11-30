@@ -1,0 +1,113 @@
+{
+  "name": "pandocfilters",
+  "version": "1.5.1",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "pandocfilters-1.5.1-py310h06a4308_0.conda",
+  "md5": "7d806ed8972cff4106c8a1ae67172ca1",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/pandocfilters-1.5.1-py310h06a4308_0.conda",
+  "sha256": "df91a12d55d9bae998dbbeac72acda990fbdce24a051b9596b2630ef365f1b0c",
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1756977793000,
+  "size": 15682,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/pandocfilters-1.5.1-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/pandocfilters-1.5.1-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/__pycache__/pandocfilters.cpython-310.pyc",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/METADATA",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/RECORD",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/WHEEL",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/pandocfilters.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/__pycache__/pandocfilters.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "3488bf5f46558c766f5b3f350e4ef33cefe9a20850aec5750685fd0d580a8258",
+        "size_in_bytes": 8897,
+        "sha256_in_prefix": "3488bf5f46558c766f5b3f350e4ef33cefe9a20850aec5750685fd0d580a8258"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "3c554a5805756ae5df1215b84b6c13fab7cd20b2f407d074be8f3a927292a6d5",
+        "size_in_bytes": 9175,
+        "sha256_in_prefix": "3c554a5805756ae5df1215b84b6c13fab7cd20b2f407d074be8f3a927292a6d5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "1320e539909bdc022430d233dbcc6e4d1544b5b20cf5ca372ed24762412d4888",
+        "size_in_bytes": 840,
+        "sha256_in_prefix": "1320e539909bdc022430d233dbcc6e4d1544b5b20cf5ca372ed24762412d4888"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ef001b648f00d548cdfa3e3e6987faeaa071399d08a32d1037292463935c189a",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "ef001b648f00d548cdfa3e3e6987faeaa071399d08a32d1037292463935c189a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "007d65f74b01cc08817328b71d7b14c3f3baa2eb9f4555390644b17309e333fc",
+        "size_in_bytes": 103,
+        "sha256_in_prefix": "007d65f74b01cc08817328b71d7b14c3f3baa2eb9f4555390644b17309e333fc"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "56766ce9972a533fcf67330f1abbeb414e153c7e58c27dc54441bc0fafa81492",
+        "size_in_bytes": 1496,
+        "sha256_in_prefix": "56766ce9972a533fcf67330f1abbeb414e153c7e58c27dc54441bc0fafa81492"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters-1.5.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "87b8354e84563a696aadf8c4117127025462b410050e8abc988fab34e09263ff",
+        "size_in_bytes": 14,
+        "sha256_in_prefix": "87b8354e84563a696aadf8c4117127025462b410050e8abc988fab34e09263ff"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pandocfilters.py",
+        "path_type": "hardlink",
+        "sha256": "76a0d3fe5224b213f26d80974193675cab97aec081c775fc228f4dcd9bdcf026",
+        "size_in_bytes": 9070,
+        "sha256_in_prefix": "76a0d3fe5224b213f26d80974193675cab97aec081c775fc228f4dcd9bdcf026"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/pandocfilters-1.5.1-py310h06a4308_0",
+    "type": 1
+  }
+}

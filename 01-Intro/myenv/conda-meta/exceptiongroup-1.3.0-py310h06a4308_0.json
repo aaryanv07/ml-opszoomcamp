@@ -1,0 +1,194 @@
+{
+  "name": "exceptiongroup",
+  "version": "1.3.0",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "exceptiongroup-1.3.0-py310h06a4308_0.conda",
+  "md5": "d6df5265ae4fca8d3a5de7b45bf2fce2",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/exceptiongroup-1.3.0-py310h06a4308_0.conda",
+  "sha256": "490d1e71d99d52026daaf7edf655c4073a2ab05e43aa274cee093dd8674d3385",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "typing-extensions >=4.6.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1761560363000,
+  "size": 41458,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/exceptiongroup-1.3.0-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/exceptiongroup-1.3.0-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/METADATA",
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/RECORD",
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/WHEEL",
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/exceptiongroup/__init__.py",
+    "lib/python3.10/site-packages/exceptiongroup/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/exceptiongroup/__pycache__/_catch.cpython-310.pyc",
+    "lib/python3.10/site-packages/exceptiongroup/__pycache__/_exceptions.cpython-310.pyc",
+    "lib/python3.10/site-packages/exceptiongroup/__pycache__/_formatting.cpython-310.pyc",
+    "lib/python3.10/site-packages/exceptiongroup/__pycache__/_suppress.cpython-310.pyc",
+    "lib/python3.10/site-packages/exceptiongroup/__pycache__/_version.cpython-310.pyc",
+    "lib/python3.10/site-packages/exceptiongroup/_catch.py",
+    "lib/python3.10/site-packages/exceptiongroup/_exceptions.py",
+    "lib/python3.10/site-packages/exceptiongroup/_formatting.py",
+    "lib/python3.10/site-packages/exceptiongroup/_suppress.py",
+    "lib/python3.10/site-packages/exceptiongroup/_version.py",
+    "lib/python3.10/site-packages/exceptiongroup/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "a2202afa5957a8e695d01ddd24ddf5e928ed0a9b6142fb908e656e54e6db69e4",
+        "size_in_bytes": 6725,
+        "sha256_in_prefix": "a2202afa5957a8e695d01ddd24ddf5e928ed0a9b6142fb908e656e54e6db69e4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "ab2f181c081359e45b915923439677adebd5d9c1121bed092139059e215b9b9b",
+        "size_in_bytes": 1551,
+        "sha256_in_prefix": "ab2f181c081359e45b915923439677adebd5d9c1121bed092139059e215b9b9b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "6217447d6402c13e6a3e1e9d8415b7202924031dcfec1608ba1de6575be886fb",
+        "size_in_bytes": 104,
+        "sha256_in_prefix": "6217447d6402c13e6a3e1e9d8415b7202924031dcfec1608ba1de6575be886fb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup-1.3.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6e5070d765031e0ad403a1cbf90ae6d19a0228f802e320b7acff460aa72ed47c",
+        "size_in_bytes": 3704,
+        "sha256_in_prefix": "6e5070d765031e0ad403a1cbf90ae6d19a0228f802e320b7acff460aa72ed47c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ec31d2d210e4f9122cdc841cdd26d9541d3ed4c86248227d5e0bc4c849682fb3",
+        "size_in_bytes": 1049,
+        "sha256_in_prefix": "ec31d2d210e4f9122cdc841cdd26d9541d3ed4c86248227d5e0bc4c849682fb3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ad36df9439a9a4dbe927d9140ab8044c1bf1f3ff77447426402c1745879b9bed",
+        "size_in_bytes": 844,
+        "sha256_in_prefix": "ad36df9439a9a4dbe927d9140ab8044c1bf1f3ff77447426402c1745879b9bed"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__pycache__/_catch.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "3a679ab5a8ff576b6975c57a060498274e04661ead8f4a2c7da92d2bf5fa3b51",
+        "size_in_bytes": 3229,
+        "sha256_in_prefix": "3a679ab5a8ff576b6975c57a060498274e04661ead8f4a2c7da92d2bf5fa3b51"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__pycache__/_exceptions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a5da15504fd9cb09b4d0ae97f5ab1028aa13bfccd754309635c3f41f2534c35d",
+        "size_in_bytes": 10182,
+        "sha256_in_prefix": "a5da15504fd9cb09b4d0ae97f5ab1028aa13bfccd754309635c3f41f2534c35d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__pycache__/_formatting.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "630536d249711196d2f3537cb67c9a0029f6631dd7356e95ada0a1baf1fc7643",
+        "size_in_bytes": 12244,
+        "sha256_in_prefix": "630536d249711196d2f3537cb67c9a0029f6631dd7356e95ada0a1baf1fc7643"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__pycache__/_suppress.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b35d362f67741b166a76e7b2c126e9cbf0ab1dc4cc1dd01200c2926e557c17fb",
+        "size_in_bytes": 1530,
+        "sha256_in_prefix": "b35d362f67741b166a76e7b2c126e9cbf0ab1dc4cc1dd01200c2926e557c17fb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/__pycache__/_version.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "de9afadfc43a716373c139101b777e40d581728350a49cd66060a651fae00936",
+        "size_in_bytes": 524,
+        "sha256_in_prefix": "de9afadfc43a716373c139101b777e40d581728350a49cd66060a651fae00936"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/_catch.py",
+        "path_type": "hardlink",
+        "sha256": "09a25ecf713e264afeec1ed14f77f3bac74b5a7bb279e928a12167ecac96b7db",
+        "size_in_bytes": 4680,
+        "sha256_in_prefix": "09a25ecf713e264afeec1ed14f77f3bac74b5a7bb279e928a12167ecac96b7db"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "c0fc0fb19eb8497129b6ec1be17ad321ad4c73bf2ea85e6f982ad74dd9652e7e",
+        "size_in_bytes": 11463,
+        "sha256_in_prefix": "c0fc0fb19eb8497129b6ec1be17ad321ad4c73bf2ea85e6f982ad74dd9652e7e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/_formatting.py",
+        "path_type": "hardlink",
+        "sha256": "e140ba6d43772be171117f7afe8cf381e5f4e5f0b2a6b97aa82551f9e7c1990d",
+        "size_in_bytes": 21032,
+        "sha256_in_prefix": "e140ba6d43772be171117f7afe8cf381e5f4e5f0b2a6b97aa82551f9e7c1990d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/_suppress.py",
+        "path_type": "hardlink",
+        "sha256": "2d7d753d1369721c1f356c04318f769d837517fe6a15e9d0712f048c838d5ca1",
+        "size_in_bytes": 1772,
+        "sha256_in_prefix": "2d7d753d1369721c1f356c04318f769d837517fe6a15e9d0712f048c838d5ca1"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/_version.py",
+        "path_type": "hardlink",
+        "sha256": "a83b5c3d974acf12e977cbd597a7e920520c916b761cafdc3bd80b0f068711d9",
+        "size_in_bytes": 511,
+        "sha256_in_prefix": "a83b5c3d974acf12e977cbd597a7e920520c916b761cafdc3bd80b0f068711d9"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/exceptiongroup/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/exceptiongroup-1.3.0-py310h06a4308_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": "async-lru",
+  "version": "2.0.5",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "async-lru-2.0.5-py310h06a4308_0.conda",
+  "md5": "0b8c3ca45e4b658f7dc3f82729532c3e",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/async-lru-2.0.5-py310h06a4308_0.conda",
+  "sha256": "d17c1d01df4cb70d8737059b7359e776b95c2609037e460b529682290f594fbc",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "typing_extensions >=4.0.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1761121528000,
+  "size": 18430,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/async-lru-2.0.5-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/async-lru-2.0.5-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/METADATA",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/RECORD",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/WHEEL",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/async_lru/__init__.py",
+    "lib/python3.10/site-packages/async_lru/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/async_lru/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "f9b00650069bda8396d80a2115f5231a1e3fcc97159c82d687c77a15d7704d1e",
+        "size_in_bytes": 4507,
+        "sha256_in_prefix": "f9b00650069bda8396d80a2115f5231a1e3fcc97159c82d687c77a15d7704d1e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "624723d23dbf2d7ebf5f441884cacdf87213a80f9761c1554d5572a6911c2477",
+        "size_in_bytes": 889,
+        "sha256_in_prefix": "624723d23dbf2d7ebf5f441884cacdf87213a80f9761c1554d5572a6911c2477"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "9a4ca0feac27d3b3a12502b90572696d46bf4dc86138b0f07008ed77f1478e47",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "9a4ca0feac27d3b3a12502b90572696d46bf4dc86138b0f07008ed77f1478e47"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "ea65975679bc2093be925d520358e41096bd96fddedee3e929160a5faadcf573",
+        "size_in_bytes": 1226,
+        "sha256_in_prefix": "ea65975679bc2093be925d520358e41096bd96fddedee3e929160a5faadcf573"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru-2.0.5.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "9d4cbe176b6afe07f462c40a206a879a44bf5c9c54fdd42520db976480074ec9",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "9d4cbe176b6afe07f462c40a206a879a44bf5c9c54fdd42520db976480074ec9"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "79b1e0dd889bf082eaab49cd3d1186eb7ddbde455bd5968915c65e9988929448",
+        "size_in_bytes": 9425,
+        "sha256_in_prefix": "79b1e0dd889bf082eaab49cd3d1186eb7ddbde455bd5968915c65e9988929448"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a52dde78f51aaf9526573b7d1dadb7218a0d626a1190deee3c7391b5926eeda6",
+        "size_in_bytes": 9415,
+        "sha256_in_prefix": "a52dde78f51aaf9526573b7d1dadb7218a0d626a1190deee3c7391b5926eeda6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/async_lru/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/async-lru-2.0.5-py310h06a4308_0",
+    "type": 1
+  }
+}

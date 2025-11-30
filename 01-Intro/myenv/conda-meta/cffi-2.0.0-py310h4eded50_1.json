@@ -1,0 +1,445 @@
+{
+  "name": "cffi",
+  "version": "2.0.0",
+  "build": "py310h4eded50_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "cffi-2.0.0-py310h4eded50_1.conda",
+  "md5": "e435c5933074d5d185de4bf9bb85e72f",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/cffi-2.0.0-py310h4eded50_1.conda",
+  "sha256": "e2ab8514fd6fcb97443e62c24e12c9d48f70ef3f832061347c6264cec3de04c2",
+  "depends": [
+    "pycparser",
+    "libgcc-ng >=11.2.0",
+    "python >=3.10,<3.11.0a0",
+    "__glibc >=2.28,<3.0.a0",
+    "libffi >=3.4,<4.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1761832799000,
+  "size": 242945,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/cffi-2.0.0-py310h4eded50_1.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/cffi-2.0.0-py310h4eded50_1",
+  "files": [
+    "lib/python3.10/site-packages/_cffi_backend.cpython-310-x86_64-linux-gnu.so",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/METADATA",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/RECORD",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/WHEEL",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/entry_points.txt",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/licenses/AUTHORS",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/cffi-2.0.0.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/cffi/__init__.py",
+    "lib/python3.10/site-packages/cffi/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/_imp_emulation.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/_shimmed_dist_utils.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/api.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/backend_ctypes.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/cffi_opcode.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/commontypes.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/cparser.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/error.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/ffiplatform.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/lock.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/model.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/pkgconfig.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/recompiler.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/setuptools_ext.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/vengine_cpy.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/vengine_gen.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/__pycache__/verifier.cpython-310.pyc",
+    "lib/python3.10/site-packages/cffi/_cffi_errors.h",
+    "lib/python3.10/site-packages/cffi/_cffi_include.h",
+    "lib/python3.10/site-packages/cffi/_embedding.h",
+    "lib/python3.10/site-packages/cffi/_imp_emulation.py",
+    "lib/python3.10/site-packages/cffi/_shimmed_dist_utils.py",
+    "lib/python3.10/site-packages/cffi/api.py",
+    "lib/python3.10/site-packages/cffi/backend_ctypes.py",
+    "lib/python3.10/site-packages/cffi/cffi_opcode.py",
+    "lib/python3.10/site-packages/cffi/commontypes.py",
+    "lib/python3.10/site-packages/cffi/cparser.py",
+    "lib/python3.10/site-packages/cffi/error.py",
+    "lib/python3.10/site-packages/cffi/ffiplatform.py",
+    "lib/python3.10/site-packages/cffi/lock.py",
+    "lib/python3.10/site-packages/cffi/model.py",
+    "lib/python3.10/site-packages/cffi/parse_c_type.h",
+    "lib/python3.10/site-packages/cffi/pkgconfig.py",
+    "lib/python3.10/site-packages/cffi/recompiler.py",
+    "lib/python3.10/site-packages/cffi/setuptools_ext.py",
+    "lib/python3.10/site-packages/cffi/vengine_cpy.py",
+    "lib/python3.10/site-packages/cffi/vengine_gen.py",
+    "lib/python3.10/site-packages/cffi/verifier.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/_cffi_backend.cpython-310-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "8224ae991dbedba9eddcd959b288d18423ba28d9cd091b74bfbb9e72b2b13800",
+        "size_in_bytes": 219832,
+        "sha256_in_prefix": "8224ae991dbedba9eddcd959b288d18423ba28d9cd091b74bfbb9e72b2b13800"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "b98ce7e3417af089bc12d5c73412d9b3b1683ccf8ec73c986c35ac8c9be1ba39",
+        "size_in_bytes": 2559,
+        "sha256_in_prefix": "b98ce7e3417af089bc12d5c73412d9b3b1683ccf8ec73c986c35ac8c9be1ba39"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "bc951bbc52c48d340abb3a13e7af2c5999d9b623fb9bed7f3bee88af2f1b5e75",
+        "size_in_bytes": 3458,
+        "sha256_in_prefix": "bc951bbc52c48d340abb3a13e7af2c5999d9b623fb9bed7f3bee88af2f1b5e75"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "d3e1bbc281b82e0bad718cd418908e60582887be3df85b5f85231e20f2d5192d",
+        "size_in_bytes": 104,
+        "sha256_in_prefix": "d3e1bbc281b82e0bad718cd418908e60582887be3df85b5f85231e20f2d5192d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "b51d9d4c1bc85c1fb20d3b948dac4a68c46aed6998af157e2636d952986f9809",
+        "size_in_bytes": 94,
+        "sha256_in_prefix": "b51d9d4c1bc85c1fb20d3b948dac4a68c46aed6998af157e2636d952986f9809"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "cba8d3c67c9eb8b9cbf9725c0eff2e30bde7eb0c98886460f0c4e9fd0189f47a",
+        "size_in_bytes": 75,
+        "sha256_in_prefix": "cba8d3c67c9eb8b9cbf9725c0eff2e30bde7eb0c98886460f0c4e9fd0189f47a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/licenses/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "2a67a60bbfb33759d67d645ff131b8e6d6bc4cafc232d751fcac3eda4d314cc8",
+        "size_in_bytes": 208,
+        "sha256_in_prefix": "2a67a60bbfb33759d67d645ff131b8e6d6bc4cafc232d751fcac3eda4d314cc8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+        "size_in_bytes": 1123,
+        "sha256_in_prefix": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi-2.0.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "ac4ed6477ad97cd2b1588f7e8e7ea1b0708097b303901f859ae41bc568c57a14",
+        "size_in_bytes": 19,
+        "sha256_in_prefix": "ac4ed6477ad97cd2b1588f7e8e7ea1b0708097b303901f859ae41bc568c57a14"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "fa4b0143b31f0f356f6c1955fdfb5805602612a7c0f3a963233331cda65e0252",
+        "size_in_bytes": 511,
+        "sha256_in_prefix": "fa4b0143b31f0f356f6c1955fdfb5805602612a7c0f3a963233331cda65e0252"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0fe703668e7052044df4d8a9dee4c6b3dfb4b838bb26e11b9fd6eba5091948e6",
+        "size_in_bytes": 478,
+        "sha256_in_prefix": "0fe703668e7052044df4d8a9dee4c6b3dfb4b838bb26e11b9fd6eba5091948e6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/_imp_emulation.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "644d9eb3f979a5628395dbb65a4fea522ea9672a685cd0f7c08d9e783abdc84c",
+        "size_in_bytes": 2454,
+        "sha256_in_prefix": "644d9eb3f979a5628395dbb65a4fea522ea9672a685cd0f7c08d9e783abdc84c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/_shimmed_dist_utils.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9d0cd46e07b06272a3860f0671738867e434a4a647ff177fc7e6881d4ed062b2",
+        "size_in_bytes": 1703,
+        "sha256_in_prefix": "9d0cd46e07b06272a3860f0671738867e434a4a647ff177fc7e6881d4ed062b2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/api.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "205739408934f4b32f8f58171f65cc2b51dac1f596db12f15dd5c6672c9f2210",
+        "size_in_bytes": 34346,
+        "sha256_in_prefix": "205739408934f4b32f8f58171f65cc2b51dac1f596db12f15dd5c6672c9f2210"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/backend_ctypes.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ac83c4d82ba1fe65f5341801cd28c39766b87b24ad64d876120e179960b671c5",
+        "size_in_bytes": 39562,
+        "sha256_in_prefix": "ac83c4d82ba1fe65f5341801cd28c39766b87b24ad64d876120e179960b671c5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/cffi_opcode.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "aed09d475e3d6f0e311d93b8b9aaabc0449ae043116f6df674866a9b0581b9b8",
+        "size_in_bytes": 5047,
+        "sha256_in_prefix": "aed09d475e3d6f0e311d93b8b9aaabc0449ae043116f6df674866a9b0581b9b8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/commontypes.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c6df40371f9f2c9cf744368b15004b1f3335e0d075de2e0f92bc53b8b9aba2b8",
+        "size_in_bytes": 1966,
+        "sha256_in_prefix": "c6df40371f9f2c9cf744368b15004b1f3335e0d075de2e0f92bc53b8b9aba2b8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/cparser.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "14355da4f081a7cba1f5baff3dc0fc9c5711058ccb6b5c8844e0902d3e697ed1",
+        "size_in_bytes": 23908,
+        "sha256_in_prefix": "14355da4f081a7cba1f5baff3dc0fc9c5711058ccb6b5c8844e0902d3e697ed1"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/error.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "19410d33ac02d6b29e1c9803b6e2972391a7254fe2de6ae26bb1a082741572c6",
+        "size_in_bytes": 1446,
+        "sha256_in_prefix": "19410d33ac02d6b29e1c9803b6e2972391a7254fe2de6ae26bb1a082741572c6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/ffiplatform.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9a9cf5b3b5a538ff2e550c8645dcebf4dce2385d20ec0d8fafdfc6bd925fb275",
+        "size_in_bytes": 3275,
+        "sha256_in_prefix": "9a9cf5b3b5a538ff2e550c8645dcebf4dce2385d20ec0d8fafdfc6bd925fb275"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/lock.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ea6b1e32cfcac59c2e026451405404c44bc75dfa6fae8725296db669f25e7761",
+        "size_in_bytes": 383,
+        "sha256_in_prefix": "ea6b1e32cfcac59c2e026451405404c44bc75dfa6fae8725296db669f25e7761"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/model.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b098e9046506284c7a6ee7ffbb0396fc1ba24e6915f385cd5fa45f6428802635",
+        "size_in_bytes": 19828,
+        "sha256_in_prefix": "b098e9046506284c7a6ee7ffbb0396fc1ba24e6915f385cd5fa45f6428802635"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/pkgconfig.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "57f05414eadffe6364437bf21fa0357d3be84bec7235891e262c64ae1c4357ff",
+        "size_in_bytes": 4917,
+        "sha256_in_prefix": "57f05414eadffe6364437bf21fa0357d3be84bec7235891e262c64ae1c4357ff"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/recompiler.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "e13396aed58cd548fff16374fc073861da93eff16508b65d449256f7b0706194",
+        "size_in_bytes": 46946,
+        "sha256_in_prefix": "e13396aed58cd548fff16374fc073861da93eff16508b65d449256f7b0706194"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/setuptools_ext.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "061aa2876aa7ffa54875c827b28d47187c8b6220d66487cc71b3c17103999f46",
+        "size_in_bytes": 7472,
+        "sha256_in_prefix": "061aa2876aa7ffa54875c827b28d47187c8b6220d66487cc71b3c17103999f46"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/vengine_cpy.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9f8e65913bd655bcd5cb488396b3d637cb4e50a90a218e6568a5a4def7a8c691",
+        "size_in_bytes": 35815,
+        "sha256_in_prefix": "9f8e65913bd655bcd5cb488396b3d637cb4e50a90a218e6568a5a4def7a8c691"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/vengine_gen.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8cdfb9ab32790753c75861bbf8695440d9118922dadb2196c85870f3393b176f",
+        "size_in_bytes": 21166,
+        "sha256_in_prefix": "8cdfb9ab32790753c75861bbf8695440d9118922dadb2196c85870f3393b176f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/__pycache__/verifier.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1eae0e67499aef204def53aa7db897d155306f7e32bddf7047cb752e93d3347d",
+        "size_in_bytes": 9310,
+        "sha256_in_prefix": "1eae0e67499aef204def53aa7db897d155306f7e32bddf7047cb752e93d3347d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/_cffi_errors.h",
+        "path_type": "hardlink",
+        "sha256": "cd05edeee47f9bc8145be7c8da1260d0aa129091705eff111949040d9d7bedd4",
+        "size_in_bytes": 3908,
+        "sha256_in_prefix": "cd05edeee47f9bc8145be7c8da1260d0aa129091705eff111949040d9d7bedd4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/_cffi_include.h",
+        "path_type": "hardlink",
+        "sha256": "131866826f6acc75b35a2be37d37b40fb5e9e2b3d4915c5d36ec0684c4cccdbc",
+        "size_in_bytes": 15055,
+        "sha256_in_prefix": "131866826f6acc75b35a2be37d37b40fb5e9e2b3d4915c5d36ec0684c4cccdbc"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/_embedding.h",
+        "path_type": "hardlink",
+        "sha256": "022df71476e513b5d2a47382a7c90f716c0de7ff41575e0ebcdd0955ae884e9c",
+        "size_in_bytes": 18786,
+        "sha256_in_prefix": "022df71476e513b5d2a47382a7c90f716c0de7ff41575e0ebcdd0955ae884e9c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/_imp_emulation.py",
+        "path_type": "hardlink",
+        "sha256": "4714441bccc06c8d913c6070c3dd2eff97e2f2c59d6a1a5d8a93a83f3929ec2d",
+        "size_in_bytes": 2960,
+        "sha256_in_prefix": "4714441bccc06c8d913c6070c3dd2eff97e2f2c59d6a1a5d8a93a83f3929ec2d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/_shimmed_dist_utils.py",
+        "path_type": "hardlink",
+        "sha256": "0638f6c26f3265bbc5bd6131e4011f9aa6aa6726458587e8c8b2d01e45d9b9aa",
+        "size_in_bytes": 2230,
+        "sha256_in_prefix": "0638f6c26f3265bbc5bd6131e4011f9aa6aa6726458587e8c8b2d01e45d9b9aa"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/api.py",
+        "path_type": "hardlink",
+        "sha256": "6a506fea1650923a66669941a6175a467da53cef7e08e46cfccee2c5a6ef6562",
+        "size_in_bytes": 42169,
+        "sha256_in_prefix": "6a506fea1650923a66669941a6175a467da53cef7e08e46cfccee2c5a6ef6562"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/backend_ctypes.py",
+        "path_type": "hardlink",
+        "sha256": "879648ccb73a0455579c6c9cf713ea656512eea1b2ef21520ea5deebc49af33e",
+        "size_in_bytes": 42454,
+        "sha256_in_prefix": "879648ccb73a0455579c6c9cf713ea656512eea1b2ef21520ea5deebc49af33e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/cffi_opcode.py",
+        "path_type": "hardlink",
+        "sha256": "243579974474fce69d057fee13bc4f3d362d31d9a9a7c23d51877a6afeda8835",
+        "size_in_bytes": 5731,
+        "sha256_in_prefix": "243579974474fce69d057fee13bc4f3d362d31d9a9a7c23d51877a6afeda8835"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/commontypes.py",
+        "path_type": "hardlink",
+        "sha256": "ecdeb33ed08596fc57316847574f29b148dd6082b65e0b0ddf2a39760b9afefe",
+        "size_in_bytes": 2805,
+        "sha256_in_prefix": "ecdeb33ed08596fc57316847574f29b148dd6082b65e0b0ddf2a39760b9afefe"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/cparser.py",
+        "path_type": "hardlink",
+        "sha256": "4144df9a52fe68ef8c611f1b14696f0141dcdfa390afb5d82ded162e41858d1a",
+        "size_in_bytes": 44790,
+        "sha256_in_prefix": "4144df9a52fe68ef8c611f1b14696f0141dcdfa390afb5d82ded162e41858d1a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/error.py",
+        "path_type": "hardlink",
+        "sha256": "bfac53892e14d24bc3732e21fc10d1a39bf7f5942e8fe20c4582efe444dd759b",
+        "size_in_bytes": 877,
+        "sha256_in_prefix": "bfac53892e14d24bc3732e21fc10d1a39bf7f5942e8fe20c4582efe444dd759b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/ffiplatform.py",
+        "path_type": "hardlink",
+        "sha256": "6afc458dd8a460626812d9893bb7b0566c06fd511597a119fd668d859602aafe",
+        "size_in_bytes": 3584,
+        "sha256_in_prefix": "6afc458dd8a460626812d9893bb7b0566c06fd511597a119fd668d859602aafe"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/lock.py",
+        "path_type": "hardlink",
+        "sha256": "97d4d37703083298ba8c39091a742013d72f4c847b0809ed209afc1061edde96",
+        "size_in_bytes": 747,
+        "sha256_in_prefix": "97d4d37703083298ba8c39091a742013d72f4c847b0809ed209afc1061edde96"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/model.py",
+        "path_type": "hardlink",
+        "sha256": "5b7d14150644ef78cbe4cc7937cd584fbeeeb365b68898d39b45d87e7c33d5c8",
+        "size_in_bytes": 21797,
+        "sha256_in_prefix": "5b7d14150644ef78cbe4cc7937cd584fbeeeb365b68898d39b45d87e7c33d5c8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/parse_c_type.h",
+        "path_type": "hardlink",
+        "sha256": "39dc107f033d92dababe5081e377b11509b10c1b63d8c04d74af0b625d79b63c",
+        "size_in_bytes": 5976,
+        "sha256_in_prefix": "39dc107f033d92dababe5081e377b11509b10c1b63d8c04d74af0b625d79b63c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/pkgconfig.py",
+        "path_type": "hardlink",
+        "sha256": "2cfd70eef996be62b0caa2da535676e3714e58635032b80c519aef805b8e95ca",
+        "size_in_bytes": 4374,
+        "sha256_in_prefix": "2cfd70eef996be62b0caa2da535676e3714e58635032b80c519aef805b8e95ca"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/recompiler.py",
+        "path_type": "hardlink",
+        "sha256": "efc27a94c1043b28173668cdf7e7ce1453b78fb796fa21714abc5fbd06f9e1b6",
+        "size_in_bytes": 65509,
+        "sha256_in_prefix": "efc27a94c1043b28173668cdf7e7ce1453b78fb796fa21714abc5fbd06f9e1b6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/setuptools_ext.py",
+        "path_type": "hardlink",
+        "sha256": "d2b0b0049d56ec51d6b6230a7cd5ec4924fcf15f145ebba2e687971650cd2c6f",
+        "size_in_bytes": 9411,
+        "sha256_in_prefix": "d2b0b0049d56ec51d6b6230a7cd5ec4924fcf15f145ebba2e687971650cd2c6f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/vengine_cpy.py",
+        "path_type": "hardlink",
+        "sha256": "a3240a0f6de4a44d1a0a150a03c260d1eef6ddfa0f898ccb60475bf89d0c88db",
+        "size_in_bytes": 43881,
+        "sha256_in_prefix": "a3240a0f6de4a44d1a0a150a03c260d1eef6ddfa0f898ccb60475bf89d0c88db"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/vengine_gen.py",
+        "path_type": "hardlink",
+        "sha256": "0d494422b0e25629f53e7867d6c7e86a69d2e4d2ea7c970e76146879235e2518",
+        "size_in_bytes": 26939,
+        "sha256_in_prefix": "0d494422b0e25629f53e7867d6c7e86a69d2e4d2ea7c970e76146879235e2518"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/cffi/verifier.py",
+        "path_type": "hardlink",
+        "sha256": "a17f23a5aa21836426dda1dcce789d01dbeb566e4de2c4181b46b7128e66225e",
+        "size_in_bytes": 11182,
+        "sha256_in_prefix": "a17f23a5aa21836426dda1dcce789d01dbeb566e4de2c4181b46b7128e66225e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/cffi-2.0.0-py310h4eded50_1",
+    "type": 1
+  }
+}

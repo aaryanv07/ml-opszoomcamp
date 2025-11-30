@@ -1,0 +1,131 @@
+{
+  "name": "rpds-py",
+  "version": "0.28.0",
+  "build": "py310h498d7c9_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "rpds-py-0.28.0-py310h498d7c9_0.conda",
+  "md5": "4e6de78e297d2477714bbbd4587f8d96",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/rpds-py-0.28.0-py310h498d7c9_0.conda",
+  "sha256": "1aea0d00ba0858796e712ef69f1a8c4c6fde37cfd16f1dcf703442e327feee54",
+  "depends": [
+    "libgcc-ng >=11.2.0",
+    "python >=3.10,<3.11.0a0",
+    "__glibc >=2.28,<3.0.a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1762366532000,
+  "size": 345638,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/rpds-py-0.28.0-py310h498d7c9_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/rpds-py-0.28.0-py310h498d7c9_0",
+  "files": [
+    "lib/python3.10/site-packages/rpds/__init__.py",
+    "lib/python3.10/site-packages/rpds/__init__.pyi",
+    "lib/python3.10/site-packages/rpds/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/rpds/py.typed",
+    "lib/python3.10/site-packages/rpds/rpds.cpython-310-x86_64-linux-gnu.so",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/METADATA",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/RECORD",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/WHEEL",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/licenses/LICENSE"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/rpds/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c373205d6ee5a530880b0d0a5dbc36d105f9ef7fe46ec12758878cb0202e82f3",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "c373205d6ee5a530880b0d0a5dbc36d105f9ef7fe46ec12758878cb0202e82f3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "fa177503577506a1b12f75d9188f52a56d7ec597b6889703314e82a627a3815e",
+        "size_in_bytes": 2570,
+        "sha256_in_prefix": "fa177503577506a1b12f75d9188f52a56d7ec597b6889703314e82a627a3815e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "e30c965692d162d47eb9b6579eea4a5e7e1e0006f945218901166909b3bd5e7e",
+        "size_in_bytes": 225,
+        "sha256_in_prefix": "e30c965692d162d47eb9b6579eea4a5e7e1e0006f945218901166909b3bd5e7e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds/rpds.cpython-310-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "bbe94ebd61bc481f55d4e32f793df578a35dd8f23b88dd50504380c13176bc77",
+        "size_in_bytes": 1015392,
+        "sha256_in_prefix": "bbe94ebd61bc481f55d4e32f793df578a35dd8f23b88dd50504380c13176bc77"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "76e47a0b9f9651267eda03729663563948108b9d76df2755ff8e9f4426da6423",
+        "size_in_bytes": 4145,
+        "sha256_in_prefix": "76e47a0b9f9651267eda03729663563948108b9d76df2755ff8e9f4426da6423"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "519a43ca038428aa26661094ae74942ed08ca70e907113434b095229c5319515",
+        "size_in_bytes": 947,
+        "sha256_in_prefix": "519a43ca038428aa26661094ae74942ed08ca70e907113434b095229c5319515"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "eb2378493121bad92eb95a2f21ed54c7c4ee28c6d43ce362dfabbe77d084190f",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "eb2378493121bad92eb95a2f21ed54c7c4ee28c6d43ce362dfabbe77d084190f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "6b21420d5d851dec2dc07257cfec09d94e61055e5105ae869bd073daffa2c82f",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "6b21420d5d851dec2dc07257cfec09d94e61055e5105ae869bd073daffa2c82f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/rpds_py-0.28.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909",
+        "size_in_bytes": 1057,
+        "sha256_in_prefix": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/rpds-py-0.28.0-py310h498d7c9_0",
+    "type": 1
+  }
+}

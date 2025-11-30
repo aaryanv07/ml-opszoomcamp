@@ -1,0 +1,180 @@
+{
+  "name": "mkl-service",
+  "version": "2.5.2",
+  "build": "py310hacdc0fc_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "mkl-service-2.5.2-py310hacdc0fc_0.conda",
+  "md5": "442cc31063fbeae14d9f96284733445d",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/mkl-service-2.5.2-py310hacdc0fc_0.conda",
+  "sha256": "fb3c4ffc94909ae6c8b454e8dcc63211a1d8dae6f7c4a0e224936063f6ee91de",
+  "depends": [
+    "libgcc-ng >=11.2.0",
+    "python >=3.10,<3.11.0a0",
+    "__glibc >=2.28,<3.0.a0",
+    "mkl >=2025.0.0,<2026.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1759414158000,
+  "size": 73400,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/mkl-service-2.5.2-py310hacdc0fc_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/mkl-service-2.5.2-py310hacdc0fc_0",
+  "files": [
+    "lib/python3.10/site-packages/mkl/__init__.py",
+    "lib/python3.10/site-packages/mkl/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/mkl/__pycache__/_init_helper.cpython-310.pyc",
+    "lib/python3.10/site-packages/mkl/__pycache__/_version.cpython-310.pyc",
+    "lib/python3.10/site-packages/mkl/_init_helper.py",
+    "lib/python3.10/site-packages/mkl/_mkl_service.pyx",
+    "lib/python3.10/site-packages/mkl/_mklinit.cpython-310-x86_64-linux-gnu.so",
+    "lib/python3.10/site-packages/mkl/_mklinitmodule.c",
+    "lib/python3.10/site-packages/mkl/_py_mkl_service.cpython-310-x86_64-linux-gnu.so",
+    "lib/python3.10/site-packages/mkl/_version.py",
+    "lib/python3.10/site-packages/mkl/tests/__pycache__/test_mkl_service.cpython-310.pyc",
+    "lib/python3.10/site-packages/mkl/tests/test_mkl_service.py",
+    "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/PKG-INFO",
+    "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/SOURCES.txt",
+    "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/dependency_links.txt",
+    "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/not-zip-safe",
+    "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/requires.txt",
+    "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/mkl/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "174e7bd995ff2292e2cc836c137f2c89b7ebcbcce4123cca936b05e1e3019394",
+        "size_in_bytes": 2391,
+        "sha256_in_prefix": "174e7bd995ff2292e2cc836c137f2c89b7ebcbcce4123cca936b05e1e3019394"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba47a87a5715ea9cc539e21bfb88e3282e71b576396a884006b98db289d8dbec",
+        "size_in_bytes": 1121,
+        "sha256_in_prefix": "ba47a87a5715ea9cc539e21bfb88e3282e71b576396a884006b98db289d8dbec"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/__pycache__/_init_helper.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c80b3c022a3be14c8f46a016b59a296a84116a967c9edb405e0dc105addb4de0",
+        "size_in_bytes": 445,
+        "sha256_in_prefix": "c80b3c022a3be14c8f46a016b59a296a84116a967c9edb405e0dc105addb4de0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/__pycache__/_version.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0782011d38b7573020f2cb443c1fa2d6fbc6a3e992a9d1e6bcabc36b80e10015",
+        "size_in_bytes": 158,
+        "sha256_in_prefix": "0782011d38b7573020f2cb443c1fa2d6fbc6a3e992a9d1e6bcabc36b80e10015"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/_init_helper.py",
+        "path_type": "hardlink",
+        "sha256": "26e79d0ae01e29e879ab03edb76985362718d28a9d0d6f3dda802758fdddef13",
+        "size_in_bytes": 2028,
+        "sha256_in_prefix": "26e79d0ae01e29e879ab03edb76985362718d28a9d0d6f3dda802758fdddef13"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/_mkl_service.pyx",
+        "path_type": "hardlink",
+        "sha256": "77a650599b4613fdbe69cf8102bc8331ad7bdb2c68f63e880c151f14f221c386",
+        "size_in_bytes": 33058,
+        "sha256_in_prefix": "77a650599b4613fdbe69cf8102bc8331ad7bdb2c68f63e880c151f14f221c386"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/_mklinit.cpython-310-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "e9841b988705ea6c4e3ff187fc211edf477d04c67e8b1efcbdd1301a4cc2844d",
+        "size_in_bytes": 17712,
+        "sha256_in_prefix": "e9841b988705ea6c4e3ff187fc211edf477d04c67e8b1efcbdd1301a4cc2844d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/_mklinitmodule.c",
+        "path_type": "hardlink",
+        "sha256": "406a30b4044b86cb920865747affe3a254f375d1f3a0e6233604869ab2d140ca",
+        "size_in_bytes": 6353,
+        "sha256_in_prefix": "406a30b4044b86cb920865747affe3a254f375d1f3a0e6233604869ab2d140ca"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/_py_mkl_service.cpython-310-x86_64-linux-gnu.so",
+        "path_type": "hardlink",
+        "sha256": "33bd5f99c470561f0a05f413412895daec64ec1c3d86483c4a6055ae881f96c0",
+        "size_in_bytes": 161744,
+        "sha256_in_prefix": "33bd5f99c470561f0a05f413412895daec64ec1c3d86483c4a6055ae881f96c0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/_version.py",
+        "path_type": "hardlink",
+        "sha256": "57e3622b24ddcdde566366f8892c1a33525c6ce132674207d9640a0678cdd832",
+        "size_in_bytes": 22,
+        "sha256_in_prefix": "57e3622b24ddcdde566366f8892c1a33525c6ce132674207d9640a0678cdd832"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/tests/__pycache__/test_mkl_service.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8ba28b3f87058b3186d6240c05a09453d68fb8d01e0315bd7419bb34ef4f0260",
+        "size_in_bytes": 11279,
+        "sha256_in_prefix": "8ba28b3f87058b3186d6240c05a09453d68fb8d01e0315bd7419bb34ef4f0260"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl/tests/test_mkl_service.py",
+        "path_type": "hardlink",
+        "sha256": "92b4a31f44d82356ad2528f3e4ebf2ba971bcfac7cc84d34ac182d3ebaef057c",
+        "size_in_bytes": 10017,
+        "sha256_in_prefix": "92b4a31f44d82356ad2528f3e4ebf2ba971bcfac7cc84d34ac182d3ebaef057c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/PKG-INFO",
+        "path_type": "hardlink",
+        "sha256": "170878969cea5cf34c6247fe1b36c21ad06094c6813ad73198f9f48667018808",
+        "size_in_bytes": 2972,
+        "sha256_in_prefix": "170878969cea5cf34c6247fe1b36c21ad06094c6813ad73198f9f48667018808"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/SOURCES.txt",
+        "path_type": "hardlink",
+        "sha256": "cf2efc994b3b04e0d2f6e5c2d8db719a634c19379f162879a9beb6eca559062d",
+        "size_in_bytes": 377,
+        "sha256_in_prefix": "cf2efc994b3b04e0d2f6e5c2d8db719a634c19379f162879a9beb6eca559062d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/dependency_links.txt",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1,
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/not-zip-safe",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1,
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/requires.txt",
+        "path_type": "hardlink",
+        "sha256": "910139bb4e71f452c024607c82324ae73063ca8aa6a3271b82d0d5c78d15817a",
+        "size_in_bytes": 15,
+        "sha256_in_prefix": "910139bb4e71f452c024607c82324ae73063ca8aa6a3271b82d0d5c78d15817a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/mkl_service-2.5.2-py3.10.egg-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "b1e92a43fd18113ecb2c73ba36c5d080a0cf18646198ab80356f68bc5b8cd931",
+        "size_in_bytes": 4,
+        "sha256_in_prefix": "b1e92a43fd18113ecb2c73ba36c5d080a0cf18646198ab80356f68bc5b8cd931"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/mkl-service-2.5.2-py310hacdc0fc_0",
+    "type": 1
+  }
+}

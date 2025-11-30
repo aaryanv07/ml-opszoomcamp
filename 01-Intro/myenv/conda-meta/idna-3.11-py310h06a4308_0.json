@@ -1,0 +1,225 @@
+{
+  "name": "idna",
+  "version": "3.11",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "idna-3.11-py310h06a4308_0.conda",
+  "md5": "bba512027ec98e0303eeeec66902875b",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/idna-3.11-py310h06a4308_0.conda",
+  "sha256": "5aafd0dd4e397c32a7d4d68f64496adb1b404d0713bb9096c138a83bc1b00d56",
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1761911994000,
+  "size": 200818,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/idna-3.11-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/idna-3.11-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/idna-3.11.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/idna-3.11.dist-info/METADATA",
+    "lib/python3.10/site-packages/idna-3.11.dist-info/RECORD",
+    "lib/python3.10/site-packages/idna-3.11.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/idna-3.11.dist-info/WHEEL",
+    "lib/python3.10/site-packages/idna-3.11.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/idna-3.11.dist-info/licenses/LICENSE.md",
+    "lib/python3.10/site-packages/idna/__init__.py",
+    "lib/python3.10/site-packages/idna/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/codec.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/compat.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/core.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/idnadata.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/intranges.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/package_data.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/__pycache__/uts46data.cpython-310.pyc",
+    "lib/python3.10/site-packages/idna/codec.py",
+    "lib/python3.10/site-packages/idna/compat.py",
+    "lib/python3.10/site-packages/idna/core.py",
+    "lib/python3.10/site-packages/idna/idnadata.py",
+    "lib/python3.10/site-packages/idna/intranges.py",
+    "lib/python3.10/site-packages/idna/package_data.py",
+    "lib/python3.10/site-packages/idna/py.typed",
+    "lib/python3.10/site-packages/idna/uts46data.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "7c2c12c30f52ba237c4c81e59454804944025b9e6102cf1dcca9ebf5168411b0",
+        "size_in_bytes": 8378,
+        "sha256_in_prefix": "7c2c12c30f52ba237c4c81e59454804944025b9e6102cf1dcca9ebf5168411b0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "5b8d2b2af5e7ee22a5153eea7d8a7cd250ef185c2122f6c97c6c172145ed33de",
+        "size_in_bytes": 1567,
+        "sha256_in_prefix": "5b8d2b2af5e7ee22a5153eea7d8a7cd250ef185c2122f6c97c6c172145ed33de"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "90fc9eb89eee2d990dd539f49776436a084c5c2d1ff840e304720de14807c8b8",
+        "size_in_bytes": 94,
+        "sha256_in_prefix": "90fc9eb89eee2d990dd539f49776436a084c5c2d1ff840e304720de14807c8b8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna-3.11.dist-info/licenses/LICENSE.md",
+        "path_type": "hardlink",
+        "sha256": "b7a336abf3b04e180ec065cdd16e705d079e1cc7a14f910aa6e9187f36b9cd87",
+        "size_in_bytes": 1541,
+        "sha256_in_prefix": "b7a336abf3b04e180ec065cdd16e705d079e1cc7a14f910aa6e9187f36b9cd87"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "30fa8d0cb65b5ea19a35d5f1005862a853ca1105e3bb68cd42109ecbafb97893",
+        "size_in_bytes": 868,
+        "sha256_in_prefix": "30fa8d0cb65b5ea19a35d5f1005862a853ca1105e3bb68cd42109ecbafb97893"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "24315831fd6e020af2e4ac4ad0d9d5d2ad48bcf6c761bbb41527e75d55779a77",
+        "size_in_bytes": 802,
+        "sha256_in_prefix": "24315831fd6e020af2e4ac4ad0d9d5d2ad48bcf6c761bbb41527e75d55779a77"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/codec.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2553da0050b35afed112b4dbe4dd2399e0b06e8937086827cee91d5e3b120ece",
+        "size_in_bytes": 3223,
+        "sha256_in_prefix": "2553da0050b35afed112b4dbe4dd2399e0b06e8937086827cee91d5e3b120ece"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/compat.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ec7a120f8d8d0abdcab77aa409075040099b299433eb4a2d890a933807e80d2f",
+        "size_in_bytes": 705,
+        "sha256_in_prefix": "ec7a120f8d8d0abdcab77aa409075040099b299433eb4a2d890a933807e80d2f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/core.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e22c0846112cf4f20c452d697fb473c93aa78095ecee91d5eb7f352ed4a7f4a",
+        "size_in_bytes": 9625,
+        "sha256_in_prefix": "9e22c0846112cf4f20c452d697fb473c93aa78095ecee91d5eb7f352ed4a7f4a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/idnadata.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2303b3605cd95c8be3f4ba7eaefe6e4f85593e53fce8a9a89d6fbd3f7ccca110",
+        "size_in_bytes": 198601,
+        "sha256_in_prefix": "2303b3605cd95c8be3f4ba7eaefe6e4f85593e53fce8a9a89d6fbd3f7ccca110"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/intranges.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f932fbcfc1f7ddad4a6842021d8aceb36531bebdee615620d381da607473f9fb",
+        "size_in_bytes": 1934,
+        "sha256_in_prefix": "f932fbcfc1f7ddad4a6842021d8aceb36531bebdee615620d381da607473f9fb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/package_data.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0173f2789c5054d5cde093b8b6764098179f355801ce21b4225b7d8999b8f7a0",
+        "size_in_bytes": 162,
+        "sha256_in_prefix": "0173f2789c5054d5cde093b8b6764098179f355801ce21b4225b7d8999b8f7a0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/__pycache__/uts46data.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "78a927f8b8587c9f5474c6280cfe62abb2dbcb0640cf8cfc7fbae870a2dc2695",
+        "size_in_bytes": 155170,
+        "sha256_in_prefix": "78a927f8b8587c9f5474c6280cfe62abb2dbcb0640cf8cfc7fbae870a2dc2695"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/codec.py",
+        "path_type": "hardlink",
+        "sha256": "33648658dedcb3fe81df6426293c9337ac50199798420436c225f7fc347a9681",
+        "size_in_bytes": 3438,
+        "sha256_in_prefix": "33648658dedcb3fe81df6426293c9337ac50199798420436c225f7fc347a9681"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/compat.py",
+        "path_type": "hardlink",
+        "sha256": "4732f2e90402765f7bf3868585bd845fd10a1822638343f73e294675e5d7731f",
+        "size_in_bytes": 316,
+        "sha256_in_prefix": "4732f2e90402765f7bf3868585bd845fd10a1822638343f73e294675e5d7731f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/core.py",
+        "path_type": "hardlink",
+        "sha256": "3f6ebf5d5c9cb8c4d9d51da634ad594445733399af4f375a6c15dfc99554d4b7",
+        "size_in_bytes": 13246,
+        "sha256_in_prefix": "3f6ebf5d5c9cb8c4d9d51da634ad594445733399af4f375a6c15dfc99554d4b7"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/idnadata.py",
+        "path_type": "hardlink",
+        "sha256": "486f2385a184e778a20fa078f69b76a704effd4bc295c89613e379e28476a785",
+        "size_in_bytes": 79623,
+        "sha256_in_prefix": "486f2385a184e778a20fa078f69b76a704effd4bc295c89613e379e28476a785"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/intranges.py",
+        "path_type": "hardlink",
+        "sha256": "6a652d91d8587101bc66bf82a0c33f91545a731922bc2d568313756fadca29d5",
+        "size_in_bytes": 1898,
+        "sha256_in_prefix": "6a652d91d8587101bc66bf82a0c33f91545a731922bc2d568313756fadca29d5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/package_data.py",
+        "path_type": "hardlink",
+        "sha256": "fc251abcec686e76f2346d852f21e837c4073f740cf56d6d2aec3b7aaf50c019",
+        "size_in_bytes": 21,
+        "sha256_in_prefix": "fc251abcec686e76f2346d852f21e837c4073f740cf56d6d2aec3b7aaf50c019"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/idna/uts46data.py",
+        "path_type": "hardlink",
+        "sha256": "1fd277e55903d05f4bf6628eaa378d19dd80f956ba1653e8cfa273e0aee1fa9b",
+        "size_in_bytes": 243725,
+        "sha256_in_prefix": "1fd277e55903d05f4bf6628eaa378d19dd80f956ba1653e8cfa273e0aee1fa9b"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/idna-3.11-py310h06a4308_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "name": "anyio",
+  "version": "4.10.0",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "anyio-4.10.0-py310h06a4308_0.conda",
+  "md5": "b29a60e5b9e5aff2f77cdc846fff6541",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/anyio-4.10.0-py310h06a4308_0.conda",
+  "sha256": "20f4212e6e6a35e912412dda202fced005afeffd95ece94eaab08c49c8fb6e21",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "idna >=2.8",
+    "sniffio >=1.1",
+    "exceptiongroup >=1.0.2",
+    "typing_extensions >=4.5"
+  ],
+  "constrains": [
+    "trio >=0.26.1",
+    "uvloop >=0.21"
+  ],
+  "license": "MIT",
+  "timestamp": 1758622433000,
+  "size": 235456,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/anyio-4.10.0-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/anyio-4.10.0-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/METADATA",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/RECORD",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/WHEEL",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/entry_points.txt",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/anyio-4.10.0.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/anyio/__init__.py",
+    "lib/python3.10/site-packages/anyio/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/__pycache__/from_thread.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/__pycache__/lowlevel.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/__pycache__/pytest_plugin.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/__pycache__/to_interpreter.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/__pycache__/to_process.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/__pycache__/to_thread.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_backends/__init__.py",
+    "lib/python3.10/site-packages/anyio/_backends/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_backends/__pycache__/_asyncio.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_backends/__pycache__/_trio.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_backends/_asyncio.py",
+    "lib/python3.10/site-packages/anyio/_backends/_trio.py",
+    "lib/python3.10/site-packages/anyio/_core/__init__.py",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_asyncio_selector_thread.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_contextmanagers.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_eventloop.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_exceptions.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_fileio.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_resources.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_signals.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_sockets.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_streams.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_subprocesses.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_synchronization.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_tasks.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_tempfile.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_testing.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/__pycache__/_typedattr.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/_core/_asyncio_selector_thread.py",
+    "lib/python3.10/site-packages/anyio/_core/_contextmanagers.py",
+    "lib/python3.10/site-packages/anyio/_core/_eventloop.py",
+    "lib/python3.10/site-packages/anyio/_core/_exceptions.py",
+    "lib/python3.10/site-packages/anyio/_core/_fileio.py",
+    "lib/python3.10/site-packages/anyio/_core/_resources.py",
+    "lib/python3.10/site-packages/anyio/_core/_signals.py",
+    "lib/python3.10/site-packages/anyio/_core/_sockets.py",
+    "lib/python3.10/site-packages/anyio/_core/_streams.py",
+    "lib/python3.10/site-packages/anyio/_core/_subprocesses.py",
+    "lib/python3.10/site-packages/anyio/_core/_synchronization.py",
+    "lib/python3.10/site-packages/anyio/_core/_tasks.py",
+    "lib/python3.10/site-packages/anyio/_core/_tempfile.py",
+    "lib/python3.10/site-packages/anyio/_core/_testing.py",
+    "lib/python3.10/site-packages/anyio/_core/_typedattr.py",
+    "lib/python3.10/site-packages/anyio/abc/__init__.py",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_eventloop.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_resources.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_sockets.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_streams.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_subprocesses.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_tasks.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/__pycache__/_testing.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/abc/_eventloop.py",
+    "lib/python3.10/site-packages/anyio/abc/_resources.py",
+    "lib/python3.10/site-packages/anyio/abc/_sockets.py",
+    "lib/python3.10/site-packages/anyio/abc/_streams.py",
+    "lib/python3.10/site-packages/anyio/abc/_subprocesses.py",
+    "lib/python3.10/site-packages/anyio/abc/_tasks.py",
+    "lib/python3.10/site-packages/anyio/abc/_testing.py",
+    "lib/python3.10/site-packages/anyio/from_thread.py",
+    "lib/python3.10/site-packages/anyio/lowlevel.py",
+    "lib/python3.10/site-packages/anyio/py.typed",
+    "lib/python3.10/site-packages/anyio/pytest_plugin.py",
+    "lib/python3.10/site-packages/anyio/streams/__init__.py",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/buffered.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/file.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/memory.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/stapled.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/text.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/__pycache__/tls.cpython-310.pyc",
+    "lib/python3.10/site-packages/anyio/streams/buffered.py",
+    "lib/python3.10/site-packages/anyio/streams/file.py",
+    "lib/python3.10/site-packages/anyio/streams/memory.py",
+    "lib/python3.10/site-packages/anyio/streams/stapled.py",
+    "lib/python3.10/site-packages/anyio/streams/text.py",
+    "lib/python3.10/site-packages/anyio/streams/tls.py",
+    "lib/python3.10/site-packages/anyio/to_interpreter.py",
+    "lib/python3.10/site-packages/anyio/to_process.py",
+    "lib/python3.10/site-packages/anyio/to_thread.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "d400ffeb480f82ac562ac3b9e055136ca0d01f29e2e63ff9ebf5d08a7289f4b4",
+        "size_in_bytes": 4014,
+        "sha256_in_prefix": "d400ffeb480f82ac562ac3b9e055136ca0d01f29e2e63ff9ebf5d08a7289f4b4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "e8a0727d5860dcc6b54639b0650ba013b882b320d75d67aaaf52a7585d672d5f",
+        "size_in_bytes": 6312,
+        "sha256_in_prefix": "e8a0727d5860dcc6b54639b0650ba013b882b320d75d67aaaf52a7585d672d5f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "95353a07a7887d8a224094d935cf9fc9a47a0692fa7a14f3537c466319f69fc9",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "95353a07a7887d8a224094d935cf9fc9a47a0692fa7a14f3537c466319f69fc9"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "1ed913d8869ce76952041463e331903c8081c9effea6da425c9a8c1dd8354f3e",
+        "size_in_bytes": 95,
+        "sha256_in_prefix": "1ed913d8869ce76952041463e331903c8081c9effea6da425c9a8c1dd8354f3e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "fdde98bbaba269998d7b40b2768c22ac4f429a0ef350bda0d3cb50a684b742f7",
+        "size_in_bytes": 39,
+        "sha256_in_prefix": "fdde98bbaba269998d7b40b2768c22ac4f429a0ef350bda0d3cb50a684b742f7"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+        "size_in_bytes": 1081,
+        "sha256_in_prefix": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio-4.10.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "420952322597f3fe5da685401081dd118cefa8531d4985a60a3ead630d884e44",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "420952322597f3fe5da685401081dd118cefa8531d4985a60a3ead630d884e44"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "cf72325a0590bb10a2f8a53099afb52d2cace16079d2657637c16f4bdfc878f1",
+        "size_in_bytes": 5955,
+        "sha256_in_prefix": "cf72325a0590bb10a2f8a53099afb52d2cace16079d2657637c16f4bdfc878f1"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "34964c6b7a5028e0a2b43e8b4a01d5b339f21d7f64498f9b2372249722a32cc0",
+        "size_in_bytes": 4131,
+        "sha256_in_prefix": "34964c6b7a5028e0a2b43e8b4a01d5b339f21d7f64498f9b2372249722a32cc0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/from_thread.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "355018bc1de2a013a20a58f31c8f56223fefcd783f6bc4851a0bff2d6fe7a660",
+        "size_in_bytes": 17349,
+        "sha256_in_prefix": "355018bc1de2a013a20a58f31c8f56223fefcd783f6bc4851a0bff2d6fe7a660"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/lowlevel.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "cf7cfec381bfadac5dbcafed0499ea70c85fbd49dc05d57eed3d5f9aa4f4ec83",
+        "size_in_bytes": 5128,
+        "sha256_in_prefix": "cf7cfec381bfadac5dbcafed0499ea70c85fbd49dc05d57eed3d5f9aa4f4ec83"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/pytest_plugin.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e1e65045d4ef5627a9c9cb1170711bded9d6402439a777ee078e25e68c5eef9",
+        "size_in_bytes": 8715,
+        "sha256_in_prefix": "9e1e65045d4ef5627a9c9cb1170711bded9d6402439a777ee078e25e68c5eef9"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/to_interpreter.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "e6b3f9b6e640c5d3cdc40c5785a82a896c5aa64af049697520d7c3aff2eb55c7",
+        "size_in_bytes": 6973,
+        "sha256_in_prefix": "e6b3f9b6e640c5d3cdc40c5785a82a896c5aa64af049697520d7c3aff2eb55c7"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/to_process.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "6a9e337c84763a77f17c7c7037b7662e5fff3d790bcb8a2613e2e25e8dde1267",
+        "size_in_bytes": 6563,
+        "sha256_in_prefix": "6a9e337c84763a77f17c7c7037b7662e5fff3d790bcb8a2613e2e25e8dde1267"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/__pycache__/to_thread.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c4e46b187ce888ecf8bfa7a0766827121ecb928a35da6ef5871f132f0526a001",
+        "size_in_bytes": 2577,
+        "sha256_in_prefix": "c4e46b187ce888ecf8bfa7a0766827121ecb928a35da6ef5871f132f0526a001"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_backends/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_backends/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "04911dc321811ae685990afcbdf61d6e4898adf36e05ac4303ace637e2c05576",
+        "size_in_bytes": 149,
+        "sha256_in_prefix": "04911dc321811ae685990afcbdf61d6e4898adf36e05ac4303ace637e2c05576"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_backends/__pycache__/_asyncio.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8406c23eeb32dc8eeb5154d03162f4212796b4a7e9f15de6c8572dce738aef5c",
+        "size_in_bytes": 79502,
+        "sha256_in_prefix": "8406c23eeb32dc8eeb5154d03162f4212796b4a7e9f15de6c8572dce738aef5c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_backends/__pycache__/_trio.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7ea9fbde93de23d0350834bd590573d7d8d307e787be5893bfdaf0c4fda27488",
+        "size_in_bytes": 45839,
+        "sha256_in_prefix": "7ea9fbde93de23d0350834bd590573d7d8d307e787be5893bfdaf0c4fda27488"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_backends/_asyncio.py",
+        "path_type": "hardlink",
+        "sha256": "617a502740beb4d898bd97449556b7cc67e51bf25dbdfec5343886f7e4c784c8",
+        "size_in_bytes": 97359,
+        "sha256_in_prefix": "617a502740beb4d898bd97449556b7cc67e51bf25dbdfec5343886f7e4c784c8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_backends/_trio.py",
+        "path_type": "hardlink",
+        "sha256": "b51183b68b3ac66aa61a5b2d7c8f301231af859ab4cbf4984da3369bccdab515",
+        "size_in_bytes": 41963,
+        "sha256_in_prefix": "b51183b68b3ac66aa61a5b2d7c8f301231af859ab4cbf4984da3369bccdab515"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "6ac7a11d2d1d3aef5e19aeb16426cf3e7dcb7be88337c382a0491edf42302dd4",
+        "size_in_bytes": 145,
+        "sha256_in_prefix": "6ac7a11d2d1d3aef5e19aeb16426cf3e7dcb7be88337c382a0491edf42302dd4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_asyncio_selector_thread.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c108a9215ea7a461c710ebaef5c0aa35d7a8bbc79441c7561053869b663da246",
+        "size_in_bytes": 4075,
+        "sha256_in_prefix": "c108a9215ea7a461c710ebaef5c0aa35d7a8bbc79441c7561053869b663da246"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_contextmanagers.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2bc428d4352a5d912dadae841677d29040bc79f60ccc8fb7b127b45534dc84e0",
+        "size_in_bytes": 6952,
+        "sha256_in_prefix": "2bc428d4352a5d912dadae841677d29040bc79f60ccc8fb7b127b45534dc84e0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_eventloop.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f97178138109ce6fb7edfecbcf04f6c1d96f2fac395d903cf45524fd5325f364",
+        "size_in_bytes": 4753,
+        "sha256_in_prefix": "f97178138109ce6fb7edfecbcf04f6c1d96f2fac395d903cf45524fd5325f364"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_exceptions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5df3fb62f56a0f22382d32dd5bed20546443ad41e98b290341aa1e93263a7bc6",
+        "size_in_bytes": 5103,
+        "sha256_in_prefix": "5df3fb62f56a0f22382d32dd5bed20546443ad41e98b290341aa1e93263a7bc6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_fileio.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "419a2b27a7eccd057b4e1c56335f92557d670ba433f4ac52b6c84e2327bfb89c",
+        "size_in_bytes": 26919,
+        "sha256_in_prefix": "419a2b27a7eccd057b4e1c56335f92557d670ba433f4ac52b6c84e2327bfb89c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_resources.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7239253c7eee79ee82b43016fae509363ff4688c7a74dcd762a3d83c7301c74f",
+        "size_in_bytes": 724,
+        "sha256_in_prefix": "7239253c7eee79ee82b43016fae509363ff4688c7a74dcd762a3d83c7301c74f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_signals.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7e72f077ceba003eea81c6f2d9a2e383711649c6e0069f18f2224262f69e1672",
+        "size_in_bytes": 1160,
+        "sha256_in_prefix": "7e72f077ceba003eea81c6f2d9a2e383711649c6e0069f18f2224262f69e1672"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_sockets.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "e0d08e8dea1824fda7e2b5de32bb913c8746330c32970fe4a3d180705988b118",
+        "size_in_bytes": 27445,
+        "sha256_in_prefix": "e0d08e8dea1824fda7e2b5de32bb913c8746330c32970fe4a3d180705988b118"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_streams.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef4f1e9924dbc0ae501afe2a331f49ab8dfd35f9cab64db592a30722526dbb7f",
+        "size_in_bytes": 1956,
+        "sha256_in_prefix": "ef4f1e9924dbc0ae501afe2a331f49ab8dfd35f9cab64db592a30722526dbb7f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_subprocesses.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "82a79c99752216ea602618068abd0f4f25594c3b309bd8b5ef477ec9029d5545",
+        "size_in_bytes": 7619,
+        "sha256_in_prefix": "82a79c99752216ea602618068abd0f4f25594c3b309bd8b5ef477ec9029d5545"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_synchronization.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "85c467316500c926cf9726f1407243c10b1adaa90b756a7c15110340b82545e2",
+        "size_in_bytes": 23858,
+        "sha256_in_prefix": "85c467316500c926cf9726f1407243c10b1adaa90b756a7c15110340b82545e2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_tasks.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c75423beca980f42ca9cc2459f7ee99921ac87189a300d552c032d70d2fa17a8",
+        "size_in_bytes": 5798,
+        "sha256_in_prefix": "c75423beca980f42ca9cc2459f7ee99921ac87189a300d552c032d70d2fa17a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_tempfile.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7e44c8d6c7421c897ca4fef14dc0f8748031057fbcf9fa2028213ef0d1576e12",
+        "size_in_bytes": 19323,
+        "sha256_in_prefix": "7e44c8d6c7421c897ca4fef14dc0f8748031057fbcf9fa2028213ef0d1576e12"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_testing.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7b57c3dc143243fccf2526ac9edada37ea4fac74ad35405ee261630e2b886e8e",
+        "size_in_bytes": 2880,
+        "sha256_in_prefix": "7b57c3dc143243fccf2526ac9edada37ea4fac74ad35405ee261630e2b886e8e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/__pycache__/_typedattr.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b7f74b9fd08af2d61ef481db989bba958db0568f68ab3d56e02cc5df627178ef",
+        "size_in_bytes": 3284,
+        "sha256_in_prefix": "b7f74b9fd08af2d61ef481db989bba958db0568f68ab3d56e02cc5df627178ef"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_asyncio_selector_thread.py",
+        "path_type": "hardlink",
+        "sha256": "d8f77114cddcb34d8aa7a052a696ef9914fbabb6acade4d6e45801c44b1f941a",
+        "size_in_bytes": 5626,
+        "sha256_in_prefix": "d8f77114cddcb34d8aa7a052a696ef9914fbabb6acade4d6e45801c44b1f941a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_contextmanagers.py",
+        "path_type": "hardlink",
+        "sha256": "6089c109a6e211e4be51a3ff25dc5ad426850bbd444cf5bc1d94c720cf11b1cf",
+        "size_in_bytes": 7215,
+        "sha256_in_prefix": "6089c109a6e211e4be51a3ff25dc5ad426850bbd444cf5bc1d94c720cf11b1cf"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_eventloop.py",
+        "path_type": "hardlink",
+        "sha256": "b7fb40c0114f8c5f23ad91a3949e9b6d8cba280ddb8ec6d9c55f66be1f6dd62d",
+        "size_in_bytes": 4695,
+        "sha256_in_prefix": "b7fb40c0114f8c5f23ad91a3949e9b6d8cba280ddb8ec6d9c55f66be1f6dd62d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "b90f725ecde04608598aec625ad6ef5651c1e82bc246dc4e6ca31617e327cf5f",
+        "size_in_bytes": 3683,
+        "sha256_in_prefix": "b90f725ecde04608598aec625ad6ef5651c1e82bc246dc4e6ca31617e327cf5f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_fileio.py",
+        "path_type": "hardlink",
+        "sha256": "2804f2b0364fedbbf0c23a54c0468601cd311a8b898003ea355a6704c4ec4e86",
+        "size_in_bytes": 23332,
+        "sha256_in_prefix": "2804f2b0364fedbbf0c23a54c0468601cd311a8b898003ea355a6704c4ec4e86"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_resources.py",
+        "path_type": "hardlink",
+        "sha256": "35b994e4ee545f7c44c800a7926617dbc166c1d97e7fe9f2d2d1f29b6e9ed30d",
+        "size_in_bytes": 435,
+        "sha256_in_prefix": "35b994e4ee545f7c44c800a7926617dbc166c1d97e7fe9f2d2d1f29b6e9ed30d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_signals.py",
+        "path_type": "hardlink",
+        "sha256": "bee953d4cd7174b62d011f9e6394da98881a7f559394ec0eacc1b0b309534ebf",
+        "size_in_bytes": 905,
+        "sha256_in_prefix": "bee953d4cd7174b62d011f9e6394da98881a7f559394ec0eacc1b0b309534ebf"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_sockets.py",
+        "path_type": "hardlink",
+        "sha256": "311a37bd5cc12e75b00340ea8d6849d880a3fd7290efc06d5b176b480c0a7315",
+        "size_in_bytes": 32232,
+        "sha256_in_prefix": "311a37bd5cc12e75b00340ea8d6849d880a3fd7290efc06d5b176b480c0a7315"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_streams.py",
+        "path_type": "hardlink",
+        "sha256": "3a768a8280c3f8570c4b02ef92801418fe75b06d99751bcca71b7dab6c358180",
+        "size_in_bytes": 1804,
+        "sha256_in_prefix": "3a768a8280c3f8570c4b02ef92801418fe75b06d99751bcca71b7dab6c358180"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_subprocesses.py",
+        "path_type": "hardlink",
+        "sha256": "1179b98a02fb763e7989890f95b61502ab5bab12718d4fba3a77524c8c7d4918",
+        "size_in_bytes": 8047,
+        "sha256_in_prefix": "1179b98a02fb763e7989890f95b61502ab5bab12718d4fba3a77524c8c7d4918"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_synchronization.py",
+        "path_type": "hardlink",
+        "sha256": "efa2b251b183dc0dde0973eb2e739c7107d1b0d4b121ca11dfa25e2b53f85454",
+        "size_in_bytes": 20306,
+        "sha256_in_prefix": "efa2b251b183dc0dde0973eb2e739c7107d1b0d4b121ca11dfa25e2b53f85454"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_tasks.py",
+        "path_type": "hardlink",
+        "sha256": "7f70ae5b0a34e9c099ea368ebfe24714a5a482981fd9cbda176e4e8786ae80c0",
+        "size_in_bytes": 4757,
+        "sha256_in_prefix": "7f70ae5b0a34e9c099ea368ebfe24714a5a482981fd9cbda176e4e8786ae80c0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_tempfile.py",
+        "path_type": "hardlink",
+        "sha256": "9476fb096e05c8896991fe400c07f85662c708ac041c5f67c6a3720421455220",
+        "size_in_bytes": 19697,
+        "sha256_in_prefix": "9476fb096e05c8896991fe400c07f85662c708ac041c5f67c6a3720421455220"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_testing.py",
+        "path_type": "hardlink",
+        "sha256": "6141b00397201456d44efe1615dedcbff05256be2bc93b4fa7ca30400dc97561",
+        "size_in_bytes": 2118,
+        "sha256_in_prefix": "6141b00397201456d44efe1615dedcbff05256be2bc93b4fa7ca30400dc97561"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/_core/_typedattr.py",
+        "path_type": "hardlink",
+        "sha256": "3f8a33662927dfe0dba6861cbf28214bf14e60081b994c5ea14f3e2ffd3ba593",
+        "size_in_bytes": 2508,
+        "sha256_in_prefix": "3f8a33662927dfe0dba6861cbf28214bf14e60081b994c5ea14f3e2ffd3ba593"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ea65a1725fe919786b8195473ff4c27ccbc85c83a9f66ae810533dd1f60253f5",
+        "size_in_bytes": 2869,
+        "sha256_in_prefix": "ea65a1725fe919786b8195473ff4c27ccbc85c83a9f66ae810533dd1f60253f5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f6521111fec976b708e540d90de45eb6cca2b33e4e4258d80889fb9069804d2",
+        "size_in_bytes": 2134,
+        "sha256_in_prefix": "5f6521111fec976b708e540d90de45eb6cca2b33e4e4258d80889fb9069804d2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_eventloop.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ac21663a52800509b596c26a146c6e27fb7cda22f50808fbe437691bef2d33c2",
+        "size_in_bytes": 13811,
+        "sha256_in_prefix": "ac21663a52800509b596c26a146c6e27fb7cda22f50808fbe437691bef2d33c2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_resources.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba36cd6dd0eb668510cfe9121cdb8bcb499dd8b81afd1f4994b16e0e8ad8ef1e",
+        "size_in_bytes": 1418,
+        "sha256_in_prefix": "ba36cd6dd0eb668510cfe9121cdb8bcb499dd8b81afd1f4994b16e0e8ad8ef1e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_sockets.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "3a5f317badec3f3dface03af28b4a12e9b8e9d03943530ff8fe46a55e697fe3b",
+        "size_in_bytes": 13415,
+        "sha256_in_prefix": "3a5f317badec3f3dface03af28b4a12e9b8e9d03943530ff8fe46a55e697fe3b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_streams.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "79a22c55f2eefa976e7c2bbe30676c376b8d9247ef7800d2b6852fd75f858f1f",
+        "size_in_bytes": 8700,
+        "sha256_in_prefix": "79a22c55f2eefa976e7c2bbe30676c376b8d9247ef7800d2b6852fd75f858f1f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_subprocesses.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5d20cfe47a76c6e7fd8e3448b602daaebca9b9b00646700dada4af7c80a26a1f",
+        "size_in_bytes": 2951,
+        "sha256_in_prefix": "5d20cfe47a76c6e7fd8e3448b602daaebca9b9b00646700dada4af7c80a26a1f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_tasks.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "dd622097cc00f8252c3bfe1906a33ff227ed983e84ec3a33bb4c11b35edbbe79",
+        "size_in_bytes": 4601,
+        "sha256_in_prefix": "dd622097cc00f8252c3bfe1906a33ff227ed983e84ec3a33bb4c11b35edbbe79"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/__pycache__/_testing.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "96ae4fc3da8f6526b7b5a1348cc6234029f2008a5af10557c54c4f26dffd5027",
+        "size_in_bytes": 2575,
+        "sha256_in_prefix": "96ae4fc3da8f6526b7b5a1348cc6234029f2008a5af10557c54c4f26dffd5027"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_eventloop.py",
+        "path_type": "hardlink",
+        "sha256": "febad50e83404bdc8816f484ef47b0a29a5877ff7335b4633c597950f31247c2",
+        "size_in_bytes": 10729,
+        "sha256_in_prefix": "febad50e83404bdc8816f484ef47b0a29a5877ff7335b4633c597950f31247c2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_resources.py",
+        "path_type": "hardlink",
+        "sha256": "0eb62f90d375847e94befe7fe6e2b24af0ec9e49c65437bc14229f928d15b4df",
+        "size_in_bytes": 783,
+        "sha256_in_prefix": "0eb62f90d375847e94befe7fe6e2b24af0ec9e49c65437bc14229f928d15b4df"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_sockets.py",
+        "path_type": "hardlink",
+        "sha256": "1024d8d232c4175f20af200d1d1def1735f319d67ec4fc042ead5076039bd09a",
+        "size_in_bytes": 13258,
+        "sha256_in_prefix": "1024d8d232c4175f20af200d1d1def1735f319d67ec4fc042ead5076039bd09a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_streams.py",
+        "path_type": "hardlink",
+        "sha256": "d34e462920971a9af19e1b9c20b6e84aa736245a2f102664f66de9faaab15d57",
+        "size_in_bytes": 7640,
+        "sha256_in_prefix": "d34e462920971a9af19e1b9c20b6e84aa736245a2f102664f66de9faaab15d57"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_subprocesses.py",
+        "path_type": "hardlink",
+        "sha256": "72e9803c94e4b4e42dc3adc8a86d250e9c99aaefe5d44125bd01cc8b02602f4f",
+        "size_in_bytes": 2067,
+        "sha256_in_prefix": "72e9803c94e4b4e42dc3adc8a86d250e9c99aaefe5d44125bd01cc8b02602f4f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_tasks.py",
+        "path_type": "hardlink",
+        "sha256": "261e0b5d5cf50e845a70e9f0d6bc004bdc2e8cd88458af68a9d17471312184d0",
+        "size_in_bytes": 3604,
+        "sha256_in_prefix": "261e0b5d5cf50e845a70e9f0d6bc004bdc2e8cd88458af68a9d17471312184d0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/abc/_testing.py",
+        "path_type": "hardlink",
+        "sha256": "b41254ce449f397270db77def2a489d3790995284e6238da132141ea4e8c613f",
+        "size_in_bytes": 1821,
+        "sha256_in_prefix": "b41254ce449f397270db77def2a489d3790995284e6238da132141ea4e8c613f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/from_thread.py",
+        "path_type": "hardlink",
+        "sha256": "b7c07f6a6a8506a949cbc5f5f2686fa58921cde497991b08f9ea7a620d381f83",
+        "size_in_bytes": 17678,
+        "sha256_in_prefix": "b7c07f6a6a8506a949cbc5f5f2686fa58921cde497991b08f9ea7a620d381f83"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/lowlevel.py",
+        "path_type": "hardlink",
+        "sha256": "222b159237b9930a8e0a97be460063182be5afe24114606b9286d1ee267716fe",
+        "size_in_bytes": 4153,
+        "sha256_in_prefix": "222b159237b9930a8e0a97be460063182be5afe24114606b9286d1ee267716fe"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/pytest_plugin.py",
+        "path_type": "hardlink",
+        "sha256": "a9737093d3daee13d0296a1c80b97daa28ea2863241b3747db025afa33e41943",
+        "size_in_bytes": 9375,
+        "sha256_in_prefix": "a9737093d3daee13d0296a1c80b97daa28ea2863241b3747db025afa33e41943"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "36efc93a40d8c8969938208e2b3a3e5d61ff76441bddb4d461ba4c0f79bae71b",
+        "size_in_bytes": 147,
+        "sha256_in_prefix": "36efc93a40d8c8969938208e2b3a3e5d61ff76441bddb4d461ba4c0f79bae71b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/buffered.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "23599f042b2cc0a30052259585fc09a87b2f1b3f000dff5613c49e6fd5c452c3",
+        "size_in_bytes": 6413,
+        "sha256_in_prefix": "23599f042b2cc0a30052259585fc09a87b2f1b3f000dff5613c49e6fd5c452c3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/file.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "e8b1f61bc081bee13855d0622ecf0e8db9b60a8a471e7958118f27f00d9a36a6",
+        "size_in_bytes": 5502,
+        "sha256_in_prefix": "e8b1f61bc081bee13855d0622ecf0e8db9b60a8a471e7958118f27f00d9a36a6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/memory.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "377c15cdbdb9937c5c1b91c301b50ae92d737a64b6349ccbb64460dca6e83ef2",
+        "size_in_bytes": 10027,
+        "sha256_in_prefix": "377c15cdbdb9937c5c1b91c301b50ae92d737a64b6349ccbb64460dca6e83ef2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/stapled.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "cecc974bdc01a71749dcc482d2b55174bf8ee88ed7cdb88c7be7589dc9dbcaf2",
+        "size_in_bytes": 5346,
+        "sha256_in_prefix": "cecc974bdc01a71749dcc482d2b55174bf8ee88ed7cdb88c7be7589dc9dbcaf2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/text.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "593bb93b571c8d59e12de89ef786243125c56830695bc75fb58eb1d987d22971",
+        "size_in_bytes": 7068,
+        "sha256_in_prefix": "593bb93b571c8d59e12de89ef786243125c56830695bc75fb58eb1d987d22971"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/__pycache__/tls.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c3dfb49e04ac796d2d40ddbdb31daff5e183c00e168e2022dbaca25a9c8bbc25",
+        "size_in_bytes": 12764,
+        "sha256_in_prefix": "c3dfb49e04ac796d2d40ddbdb31daff5e183c00e168e2022dbaca25a9c8bbc25"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/buffered.py",
+        "path_type": "hardlink",
+        "sha256": "8e850f773d0ea117ca80698ca4723dbd9c8c366ea5cbd8859687eb6543ecf5c4",
+        "size_in_bytes": 6162,
+        "sha256_in_prefix": "8e850f773d0ea117ca80698ca4723dbd9c8c366ea5cbd8859687eb6543ecf5c4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/file.py",
+        "path_type": "hardlink",
+        "sha256": "eaea1335be4a6cca23fba812dffc6bacbf2e64df10e2222f392d56b46c857cac",
+        "size_in_bytes": 4383,
+        "sha256_in_prefix": "eaea1335be4a6cca23fba812dffc6bacbf2e64df10e2222f392d56b46c857cac"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/memory.py",
+        "path_type": "hardlink",
+        "sha256": "19c6c5ddc6a176c74566d71365a20aa595cf0d92a8823d7cc163cf984d0e9865",
+        "size_in_bytes": 10620,
+        "sha256_in_prefix": "19c6c5ddc6a176c74566d71365a20aa595cf0d92a8823d7cc163cf984d0e9865"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/stapled.py",
+        "path_type": "hardlink",
+        "sha256": "534f690ab98ec3d9243617bab4aa29b26d5020c4f59454c5bed6fe03b4887b89",
+        "size_in_bytes": 4302,
+        "sha256_in_prefix": "534f690ab98ec3d9243617bab4aa29b26d5020c4f59454c5bed6fe03b4887b89"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/text.py",
+        "path_type": "hardlink",
+        "sha256": "b4227c9636af18cf8763468bfb94f0c6ff8acb0d417d1d01e0eb55201ea467dc",
+        "size_in_bytes": 5662,
+        "sha256_in_prefix": "b4227c9636af18cf8763468bfb94f0c6ff8acb0d417d1d01e0eb55201ea467dc"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/streams/tls.py",
+        "path_type": "hardlink",
+        "sha256": "b2249a691c97f979df0bb25b9fd563b48755cc9903b2f216ff6a5211585e0c54",
+        "size_in_bytes": 15275,
+        "sha256_in_prefix": "b2249a691c97f979df0bb25b9fd563b48755cc9903b2f216ff6a5211585e0c54"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/to_interpreter.py",
+        "path_type": "hardlink",
+        "sha256": "674fa42c2c652138c51bf44cfd335d525127a20f78978f065d50d9f34c345117",
+        "size_in_bytes": 6986,
+        "sha256_in_prefix": "674fa42c2c652138c51bf44cfd335d525127a20f78978f065d50d9f34c345117"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/to_process.py",
+        "path_type": "hardlink",
+        "sha256": "66faee7a544cf87366a836aa978b1d34e0e0d900ffb92970482c675783a1b1f4",
+        "size_in_bytes": 9595,
+        "sha256_in_prefix": "66faee7a544cf87366a836aa978b1d34e0e0d900ffb92970482c675783a1b1f4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/anyio/to_thread.py",
+        "path_type": "hardlink",
+        "sha256": "58cd8943631b56c7790f908cd3c6d0893c33648be9b068df1f5172db8ecaa034",
+        "size_in_bytes": 2396,
+        "sha256_in_prefix": "58cd8943631b56c7790f908cd3c6d0893c33648be9b068df1f5172db8ecaa034"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/anyio-4.10.0-py310h06a4308_0",
+    "type": 1
+  }
+}

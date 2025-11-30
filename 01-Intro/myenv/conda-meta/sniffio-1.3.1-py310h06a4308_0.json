@@ -1,0 +1,201 @@
+{
+  "name": "sniffio",
+  "version": "1.3.1",
+  "build": "py310h06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/linux-64",
+  "subdir": "linux-64",
+  "fn": "sniffio-1.3.1-py310h06a4308_0.conda",
+  "md5": "9d701273f0e2d91e624f303a16d942fd",
+  "url": "https://repo.anaconda.com/pkgs/main/linux-64/sniffio-1.3.1-py310h06a4308_0.conda",
+  "sha256": "f54a158eb46fe7b8d9f902ebc5cd48a55fc48a9e5da2c40261b93ea9c15173e2",
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT OR Apache-2.0",
+  "timestamp": 1764329165000,
+  "size": 16402,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/conda/pkgs/sniffio-1.3.1-py310h06a4308_0.conda",
+  "extracted_package_dir": "/opt/conda/pkgs/sniffio-1.3.1-py310h06a4308_0",
+  "files": [
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/METADATA",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/RECORD",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/WHEEL",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/licenses/LICENSE.APACHE2",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/licenses/LICENSE.MIT",
+    "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/top_level.txt",
+    "lib/python3.10/site-packages/sniffio/__init__.py",
+    "lib/python3.10/site-packages/sniffio/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/sniffio/__pycache__/_impl.cpython-310.pyc",
+    "lib/python3.10/site-packages/sniffio/__pycache__/_version.cpython-310.pyc",
+    "lib/python3.10/site-packages/sniffio/_impl.py",
+    "lib/python3.10/site-packages/sniffio/_tests/__init__.py",
+    "lib/python3.10/site-packages/sniffio/_tests/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/sniffio/_tests/__pycache__/test_sniffio.cpython-310.pyc",
+    "lib/python3.10/site-packages/sniffio/_tests/test_sniffio.py",
+    "lib/python3.10/site-packages/sniffio/_version.py",
+    "lib/python3.10/site-packages/sniffio/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "8811d9c935aff1595f725c8087560201802e0bff5ff91228b00e8dc5a31e0015",
+        "size_in_bytes": 3793,
+        "sha256_in_prefix": "8811d9c935aff1595f725c8087560201802e0bff5ff91228b00e8dc5a31e0015"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "01615d3102e4b81c9d40a6d0b023b51a63b893861111764fb2d211748744312c",
+        "size_in_bytes": 1598,
+        "sha256_in_prefix": "01615d3102e4b81c9d40a6d0b023b51a63b893861111764fb2d211748744312c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "ba9d18fda2a0798bd435f444d5184f0808a08fdcc5e63a83b3e8206fc56edd69",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "ba9d18fda2a0798bd435f444d5184f0808a08fdcc5e63a83b3e8206fc56edd69"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b",
+        "size_in_bytes": 185,
+        "sha256_in_prefix": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/licenses/LICENSE.APACHE2",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/licenses/LICENSE.MIT",
+        "path_type": "hardlink",
+        "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b",
+        "size_in_bytes": 1046,
+        "sha256_in_prefix": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio-1.3.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "bfd5095c6b390b275d095780a979108963aba69e96b71e86791acfb7dfa38c78",
+        "size_in_bytes": 8,
+        "sha256_in_prefix": "bfd5095c6b390b275d095780a979108963aba69e96b71e86791acfb7dfa38c78"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f562442655eeef296e3f462d239490f4cf4e4d07db34791a75aacad6f5c60cf3",
+        "size_in_bytes": 335,
+        "sha256_in_prefix": "f562442655eeef296e3f462d239490f4cf4e4d07db34791a75aacad6f5c60cf3"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "e3d724959acb689b9baa5258e9a5d8759b1fe4305b23017099ae08b6bc463589",
+        "size_in_bytes": 398,
+        "sha256_in_prefix": "e3d724959acb689b9baa5258e9a5d8759b1fe4305b23017099ae08b6bc463589"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/__pycache__/_impl.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "48fee3f4c0a65bfef384ff9eb9fcc2d055669f978258bc9f3c0378f824cd801b",
+        "size_in_bytes": 2641,
+        "sha256_in_prefix": "48fee3f4c0a65bfef384ff9eb9fcc2d055669f978258bc9f3c0378f824cd801b"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/__pycache__/_version.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9556f75d6b2023a32c8093ca837a003d142cdb62700c3b086e6c9febda3e75bb",
+        "size_in_bytes": 162,
+        "sha256_in_prefix": "9556f75d6b2023a32c8093ca837a003d142cdb62700c3b086e6c9febda3e75bb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/_impl.py",
+        "path_type": "hardlink",
+        "sha256": "526505319a62b8eadc8e7b8786e62260cc5e08d59faaef6406568f7f4c64e97f",
+        "size_in_bytes": 2843,
+        "sha256_in_prefix": "526505319a62b8eadc8e7b8786e62260cc5e08d59faaef6406568f7f4c64e97f"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/_tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/_tests/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "76ff531b141782d84308db9d60aad445d76ddf8d0cb0219f114344180631b087",
+        "size_in_bytes": 148,
+        "sha256_in_prefix": "76ff531b141782d84308db9d60aad445d76ddf8d0cb0219f114344180631b087"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/_tests/__pycache__/test_sniffio.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5493695f67b856853c6c7763af95c5be58e145c3a3ba497da59c5483aa57e114",
+        "size_in_bytes": 2092,
+        "sha256_in_prefix": "5493695f67b856853c6c7763af95c5be58e145c3a3ba497da59c5483aa57e114"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/_tests/test_sniffio.py",
+        "path_type": "hardlink",
+        "sha256": "30c2596498d0ad48bde5100d34cf9aff9e4166ab80fe0bf8ac7535a5ebdc4c23",
+        "size_in_bytes": 2058,
+        "sha256_in_prefix": "30c2596498d0ad48bde5100d34cf9aff9e4166ab80fe0bf8ac7535a5ebdc4c23"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/_version.py",
+        "path_type": "hardlink",
+        "sha256": "8957ace71c2c1de4734037b105a021cb1fed68db76b9c7c0ec2580a38403b7a4",
+        "size_in_bytes": 89,
+        "sha256_in_prefix": "8957ace71c2c1de4734037b105a021cb1fed68db76b9c7c0ec2580a38403b7a4"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/sniffio/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/conda/pkgs/sniffio-1.3.1-py310h06a4308_0",
+    "type": 1
+  }
+}
